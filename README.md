@@ -64,12 +64,21 @@ website/
 
 ## 4. 公開する（インターネットに出す）
 
-まだ公開していない。無料で公開するなら **GitHub Pages** がおすすめ（手順はこのあと一緒に進める）：
+**GitHub Pages**（無料）で公開する。`website/` 自体が Git リポジトリになっていて、GitHub に push すると `.github/workflows/deploy.yml` が自動でビルド・公開する（`https://<ユーザー名>.github.io/<リポジトリ名>/`）。
 
-1. GitHub アカウントを作り、空のリポジトリを作成する。
-2. `website/` の中身をリポジトリに push する（`.venv/` と `site/` は除外）。
-3. `.venv/bin/mkdocs gh-deploy` を実行すると、`https://<ユーザー名>.github.io/<リポジトリ名>/` で公開される。
-4. 公開後、`mkdocs.yml` の `site_url` を書き換える。
+更新するときの流れ：
+
+```bash
+.venv/bin/python scripts/sync_site.py      # 新しい回・URL を反映
+zsh scripts/build_prints.sh                # 復習プリント PDF を作り直す（tex を足したとき）
+git add -A && git commit -m "更新内容のメモ" && git push
+```
+
+push から1〜2分で公開サイトに反映される。
+
+### 復習プリント（PDF）を追加する
+
+`prints/<回ID>.tex`（例：`prints/b06.tex`）を既存のものをコピーして書き、`zsh scripts/build_prints.sh b06` を実行すると `docs/exercises/pdf/b06_review.pdf` ができる。続けて `sync_site.py` を実行すると、その回のページと PDF 一覧にボタンが付く。著者名は入れない（共通スタイル `prints/review.sty`）。
 
 ### 公開前チェック
 
