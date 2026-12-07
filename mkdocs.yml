@@ -1,7 +1,7 @@
 site_name: 大学数学のメガネ
 site_description: 難関大志望の高校生向け「高校数学×大学数学の視点」解説チャンネルの公式サイト
-# GitHub Pages で公開したら、そのURLに書き換える（例：https://<ユーザー名>.github.io/math-megane/）
-# site_url: https://example.github.io/math-megane/
+# 公開URL（GitHub Pages）
+site_url: https://math-megane-yt.github.io/
 
 theme:
   name: material
