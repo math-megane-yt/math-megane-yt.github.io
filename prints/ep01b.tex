@@ -1,0 +1,26 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{ep01b}{無理方程式と「2乗による集合の膨張」}
+
+\begin{problems}
+\item 次の無理方程式を、同値記号（$\iff$）を使って検算なしで解け。
+  \begin{subproblems}
+  \item $\sqrt{x+6} = x$
+  \item $\sqrt{2x+3} = x+1$
+  \end{subproblems}
+  \workspace[18em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 次の同値変形を使う（$A \geqq 0$ は $A = B^2$ から自動で保証される）。
+  \[ \sqrt{A} = B \iff A = B^2 \ \text{かつ}\ B \geqq 0 \]
+  \begin{subproblems}
+  \item $\sqrt{x+6}=x \iff x+6 = x^2 \ \text{かつ}\ x \geqq 0 \iff (x-3)(x+2)=0 \ \text{かつ}\ x \geqq 0$\\
+    \textbf{答：$x=3$}（$x=-2$ は $x \geqq 0$ に反し不適）
+  \item $\sqrt{2x+3}=x+1 \iff 2x+3 = (x+1)^2 \ \text{かつ}\ x+1 \geqq 0 \iff x^2 = 2 \ \text{かつ}\ x \geqq -1$\\
+    \textbf{答：$x=\sqrt2$}（$x=-\sqrt2$ は $x+1 \geqq 0$ に反し不適）
+  \end{subproblems}
+\end{answers}
+\end{document}

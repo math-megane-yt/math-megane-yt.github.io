@@ -1,0 +1,26 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{ep04c}{複素写像 $w = f(z)$ と除外点}
+
+\begin{problems}
+\item 1次分数変換 $w = \dfrac{az+b}{cz+d}$（$c \neq 0$, $ad - bc \neq 0$）において、どんな複素数 $z$ を入れても $w$ が絶対に取れない値（除外点）は何か。その理由を逆像の言葉で説明せよ。
+  \workspace[8em]
+\item 複素数 $z$ が虚軸上を動くとき、$w = \dfrac{z+1}{z-1}$ が描く図形を、除外点を含めて求めよ。
+  \workspace[9em]
+\item $|z| = 1$ を満たす複素数 $z$ に対して、$w = z + \dfrac1z$ が描く図形を求めよ。
+  \workspace[8em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $w = \dfrac{a}{c}$。$(cw - a)z = b - dw$ と変形すると、$w = \frac{a}{c}$ のとき
+  $0 \cdot z = \dfrac{bc - ad}{c} \neq 0$ となり、解 $z$ が存在しない（逆像 $f^{-1}\bigl(\frac{a}{c}\bigr) = \varnothing$）。
+\item $z = \dfrac{w+1}{w-1}$ を $z + \bar z = 0$ に代入して分母を払うと
+  \[ (w+1)(\bar w - 1) + (\bar w + 1)(w - 1) = 0 \iff |w|^2 = 1 \quad (w \neq 1) \]
+  \textbf{答：原点を中心とする半径 $1$ の円（ただし点 $1$ を除く）}
+\item $|z| = 1$ より $\frac1z = \bar z$ なので $w = z + \bar z = 2\,\mathrm{Re}(z)$。
+  $z = \cos\theta + i\sin\theta$ とおくと $-1 \leqq \cos\theta \leqq 1$。\\
+  \textbf{答：実軸上の線分 $[-2,\ 2]$（2点 $-2$, $2$ を結ぶ線分）}
+\end{answers}
+\end{document}

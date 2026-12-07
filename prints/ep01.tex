@@ -1,0 +1,27 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{ep01}{必要条件・十分条件と絶対値の同値変形}
+
+\begin{problems}
+\item 次の (1), (2) を「集合が膨張しないか（同値変形 $\iff$）」を意識して解け。
+  \begin{subproblems}
+  \item $|x-2| < 3x$
+  \item $|x-2| = 3x$
+  \end{subproblems}
+  \workspace[18em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item
+  \begin{subproblems}
+  \item $-3x < x-2 < 3x$ は、自動的に $3x > 0$ を含むので、そのまま同値変形してよい。
+    \[ |x-2| < 3x \iff -3x < x-2 < 3x \iff x > \tfrac12 \ \text{かつ}\ x > -1 \iff x > \tfrac12 \]
+    \textbf{答：$x > \frac12$}
+  \item $x-2 = \pm 3x$ だけでは集合が広がるので、$3x \geqq 0$ を必ず添える。
+    \[ |x-2| = 3x \iff 3x \geqq 0 \ \text{かつ}\ (x-2 = 3x \ \text{または}\ x-2 = -3x) \]
+    \textbf{答：$x = \frac12$}（$x=-1$ は $3x \geqq 0$ をみたさないので不適）
+  \end{subproblems}
+\end{answers}
+\end{document}

@@ -1,0 +1,20 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#01}{必要条件・十分条件を円の大きさで判定する}
+
+\begin{problems}
+\item 整数 $n$ について、「$n$ は $6$ の倍数である」は「$n$ は $3$ の倍数である」ための何条件か。円を2つ描いて答えよ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 条件に当てはまるものを集めて円で描く。\textbf{狭い方が十分、広い方が必要}。
+  \[ \{n \mid n \text{ は } 6 \text{ の倍数}\} \subsetneq \{n \mid n \text{ は } 3 \text{ の倍数}\} \]
+  $6$ の倍数は必ず $3$ の倍数（$6k = 3\cdot 2k$）なので、内側の円が「$6$ の倍数」、外側の円が「$3$ の倍数」。
+  逆向きが成り立たないことは反例を1つ示せばよい（$n=3$ は $3$ の倍数だが $6$ の倍数でない）。
+
+  \textbf{答：十分条件であるが、必要条件ではない}
+\end{answers}
+\end{document}

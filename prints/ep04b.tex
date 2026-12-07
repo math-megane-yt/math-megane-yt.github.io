@@ -1,0 +1,26 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{ep04b}{軌跡の文字消去と存在条件の同値変形}
+
+\begin{problems}
+\item 存在条件の代入消去 $\exists t \in I\ \bigl(t = g(x,y) \land P(x,y,t)\bigr)$ を、$t$ を消去した同値な論理式に書き換えよ。
+  \workspace[6em]
+\item 媒介変数 $t \geqq 0$ に対して $x = 2t - 1$, $y = t^2$ で表される点 $(x, y)$ の軌跡を、同値変形で求めよ。
+  \workspace[9em]
+\item 実数 $t$ が動くとき、2直線 $tx - y = 0$ と $x + ty - 2 = 0$ の交点 $(x, y)$ の軌跡を、除外点を含めて同値変形で求めよ。
+  \workspace[10em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $g(x,y) \in I \land P\bigl(x, y, g(x,y)\bigr)$。\\
+  $t$ を消去するとき、代入した式 $g(x,y)$ が元の変域 $I$ に属する条件（\textbf{変域残し}）を必ず残す。
+\item $t = \frac{x+1}{2}$ を代入消去すると
+  \[ \exists t \geqq 0\ (x = 2t-1 \land y = t^2) \iff \frac{x+1}{2} \geqq 0 \land y = \Bigl(\frac{x+1}{2}\Bigr)^2 \]
+  \textbf{答：放物線 $y = \frac14 (x+1)^2$ の $x \geqq -1$ の部分}
+\item $x \neq 0$ のとき、$t = \frac{y}{x}$ を第2式に代入消去して $x + \frac{y^2}{x} = 2 \iff (x-1)^2 + y^2 = 1$。\\
+  $x = 0$ のときは、第1式から $y = 0$、第2式は $-2 = 0$ となり不成立。\\
+  \textbf{答：円 $(x-1)^2 + y^2 = 1$（ただし点 $(0,0)$ を除く）}
+\end{answers}
+\end{document}

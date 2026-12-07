@@ -1,0 +1,30 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{ep05}{通過領域と順像法 $\mathrm{Im}\,f = \bigcup D(t)$}
+
+\begin{problems}
+\item 直線 $y = 2tx - t^2$ が $0 \leqq t \leqq 1$ を動くときの通過領域を、$x$ を固定する順像法で求めよ。
+  \workspace[12em]
+\item 複素数 $z$ が $1 \leqq |z| \leqq 2$ を満たすとき、$w = z + \dfrac1z$ の像を、半径 $r = |z|$ を固定する順像法で求めよ。
+  \workspace[12em]
+\item 順像法で和集合 $\bigcup D(r)$ をとるとき、端点 $r=1$ や $r=2$ の処理で必ず確認すべき関数の性質は何か。
+  \workspace[4em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $t$ の2次関数 $g(t) = -t^2 + 2xt$（$0 \leqq t \leqq 1$）の値域を、軸 $t = x$ の位置で3つに場合分けする。
+  \[ \begin{cases}
+    x < 0 \text{ のとき} & 2x - 1 \leqq y \leqq 0 \\
+    0 \leqq x \leqq 1 \text{ のとき} & \min(0,\ 2x-1) \leqq y \leqq x^2 \\
+    x > 1 \text{ のとき} & 0 \leqq y \leqq 2x - 1
+  \end{cases} \]
+\item $z = r(\cos\theta + i\sin\theta)$ とおくと
+  \[ w = \Bigl(r + \frac1r\Bigr)\cos\theta + i\Bigl(r - \frac1r\Bigr)\sin\theta \]
+  $r = 1$ で線分 $[-2,2]$、$1 < r \leqq 2$ で長半径 $r + \frac1r$、短半径 $r - \frac1r$ の楕円。
+  $r \geqq 1$ で両方とも単調増加なので、$w = u + iv$ として\\
+  \textbf{答：楕円 $\dfrac{u^2}{(5/2)^2} + \dfrac{v^2}{(3/2)^2} \leqq 1$ の周および内部}
+\item パラメータ $r$ に対する長半径・短半径（または最大値・最小値）の\textbf{連続性と単調性}、および境界（等号）が含まれるかどうか。
+\end{answers}
+\end{document}

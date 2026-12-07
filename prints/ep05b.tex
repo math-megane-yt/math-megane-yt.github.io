@@ -1,0 +1,23 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{ep05b}{定義域を可視化する順像法：2変数写像と線分の通過領域}
+
+\begin{problems}
+\item 正方形 $D\colon 0 \leqq x \leqq 1,\ 0 \leqq y \leqq 1$ の写像 $(u, v) = (x+y,\ xy)$ による像 $f(D)$ を、$u$ 固定の順像法で求めよ。
+  \workspace[11em]
+\item $0 < t < 1$ のとき、2点 $(t, 0)$ と $(0, 1-t)$ を結ぶ線分 $L(t)$ の通過領域を、$xt$ 平面の可視化と $x$ 固定で求めよ。
+  \workspace[11em]
+\item 相加・相乗平均や2次関数の頂点を用いるとき、スライス区間と開区間の端点で必ず確認すべき2点は何か。
+  \workspace[4em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 定義域の正方形を直線 $x + y = u$ でスライスすると、$0 \leqq u \leqq 1$ と $1 < u \leqq 2$ で $x$ の変域が切り替わる。
+  各 $u$ での $v = x(u - x)$ の範囲（縦線分 $S(u)$）を求め、その和集合 $\bigcup S(u)$ として像が確定する。
+\item 線分の通過領域は単一の写像の像ではなく「線分の和集合 $\bigcup L(t)$」。
+  パラメータ $(x, t)$ の定義域を $xt$ 平面の三角形 $0 \leqq x \leqq t < 1$ として可視化すれば、$x$ 固定時の $t$ の変域制限を落とさない。
+\item 相加・相乗平均の等号成立点 $t = \sqrt{x}$ がスライス区間 $[x, 1)$ に含まれること、および端点 $x = 0$ や開区間 $0 < t < 1$ による除外点 $(0,0)$, $(1,0)$, $(0,1)$ を必ず確認する。
+\end{answers}
+\end{document}

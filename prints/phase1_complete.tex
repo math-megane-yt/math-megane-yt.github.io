@@ -1,0 +1,54 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{Phase 1 完全講義}{論理と集合のOSインストール：章末チェック}
+
+\begin{problems}
+\item \textbf{【第1章】}「膨張・収縮しない同値変形（$\iff$）」で解け。
+  \begin{subproblems}
+  \item $\sqrt{x+6} = x$
+  \item $xy = 3x$（図形として $xy$ 平面に図示せよ）
+  \item $|x-2| < 3x$ と $|x-2| = 3x$
+  \end{subproblems}
+  \workspace[9em]
+\item \textbf{【第2章】}「先手 $\to$ 後手」と「最大値・最小値への翻訳」で解け。
+  \begin{subproblems}
+  \item $0 \leqq x \leqq 2$, $0 \leqq y \leqq 2$ のとき、
+    ① $\forall x\, \exists y,\ |x-y| \leqq a$ と ② $\exists y\, \forall x,\ |x-y| \leqq a$ が真となる実数 $a$ の範囲
+  \item $1 \leqq x \leqq 2$ において、直線 $y = ax + 1$ が ① ある $x$ で $y \geqq 3$、② すべての $x$ で $y \geqq 3$ となる $a$ の範囲
+  \item $0 \leqq x \leqq 2$, $0 \leqq a \leqq 2$ において $x^2 - 2ax + 2a \leqq k$ となる $k$ の範囲（$\forall$・$\exists$ の4パターンすべて）
+  \end{subproblems}
+  \workspace[9em]
+\item \textbf{【第3章】}「$\bigcup = \exists$」「$\bigcap = \forall$」とド・モルガンの法則で解け。
+  \begin{subproblems}
+  \item $\displaystyle\bigcup_{t \in [0,1]} [t,\ t+1]$ と $\displaystyle\bigcap_{n=1}^{\infty} \Bigl(-\frac1n,\ \frac1n\Bigr)$ を求めよ。
+  \item 2つの2次方程式 $x^2 + ax + 1 = 0$ と $x^2 + 2x + a = 0$ の少なくとも一方が実数解をもつ実数 $a$ の範囲を求めよ。
+  \item 条件 $\neg(a = b = c)$ を言い換えよ。また、$(a-1)(b-1)(c-1) = 0$ と $(a-1)^2 + (b-1)^2 + (c-1)^2 = 0$ の違いを述べよ。
+  \end{subproblems}
+  \workspace[9em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item
+  \begin{subproblems}
+  \item $x + 6 = x^2$ かつ $x \geqq 0$ より $x = 3$（$x = -2$ は膨張で出た偽の解）。
+  \item $x(y - 3) = 0$ より「$x = 0$ または $y = 3$」の十字形（2直線）。
+  \item 不等式は $-3x < x - 2 < 3x$ と同値で $x > \frac12$。等式は $x - 2 = \pm 3x$ かつ $3x \geqq 0$ で $x = \frac12$。
+  \end{subproblems}
+\item
+  \begin{subproblems}
+  \item ① $a \geqq 0$（どの縦線 $x$ でも帯と交わる点 $y = x$ がある）、② $a \geqq 1$（横線 $y = 1$ を選べば $0 \leqq x \leqq 2$ を幅 $1$ で覆える）。
+  \item ① 右端 $x = 2$ で $2a + 1 \geqq 3$ より $a \geqq 1$、② 左端 $x = 1$ で $a + 1 \geqq 3$ より $a \geqq 2$。
+  \item $x$ についての最小値 $m(a) = -a^2 + 2a$、最大値 $M(a) = \max(2a,\ 4 - 2a)$ より\\
+    ① $\forall a\, \forall x$：$k \geqq 4$、② $\forall a\, \exists x$：$k \geqq 1$、③ $\exists a\, \forall x$：$k \geqq 2$、④ $\exists a\, \exists x$：$k \geqq 0$。
+  \end{subproblems}
+\item
+  \begin{subproblems}
+  \item $\displaystyle\bigcup_{t \in [0,1]} [t,\ t+1] = [0,\ 2]$、\quad $\displaystyle\bigcap_{n=1}^{\infty} \Bigl(-\frac1n,\ \frac1n\Bigr) = \{0\}$。
+  \item 否定「$D_1 < 0$ かつ $D_2 < 0$」は $a^2 - 4 < 0$ かつ $1 - a < 0$ より $1 < a < 2$。数直線を反転して $a \leqq 1$ または $a \geqq 2$。
+  \item $\neg(a = b = c) \iff a \neq b$ または $b \neq c$。
+    積 $= 0$ は「少なくとも1つは $1$（$\cup$）」、平方和 $= 0$ は「すべて $1$（$\cap$）」。
+  \end{subproblems}
+\end{answers}
+\end{document}

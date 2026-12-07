@@ -1,0 +1,23 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{ep02c}{直線を回して見る値域の包含関係}
+
+\begin{problems}
+\item 長方形の枠 $0 \leqq x \leqq 2$, $0 \leqq y \leqq 4$ の中で、直線 $y = ax + 2$ を考える。棒の回転をイメージして、次を満たす実数 $a$ の範囲を求めよ。
+  \begin{subproblems}
+  \item $\forall x \in [0,2],\ \exists y \in [0,4],\ ax + 2 = y$
+  \item $\exists y \in [0,4],\ \forall x \in [0,2],\ ax + 2 = y$
+  \end{subproblems}
+  \workspace[18em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item
+  \begin{subproblems}
+  \item 「値域 $\subset [0,4]$」と同じ。左端 $x=0$ の高さは $2$ なので、右端 $x=2$ の高さ $2a+2$ が $0 \leqq 2a+2 \leqq 4$ に収まればよい。\quad\textbf{答：$-1 \leqq a \leqq 1$}
+  \item 1つの $y$ がすべての $x$ に共通 $\iff$ 棒が真横（定数 $y=2$）。\quad\textbf{答：$a = 0$ のみ}
+  \end{subproblems}
+\end{answers}
+\end{document}

@@ -1,0 +1,24 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{論理式完全講義}{$\forall$・$\exists$・$\exists!$ の文法と否定}
+
+\begin{problems}
+\item 「$x > 0$ であるすべての実数 $x$ に対して $f(x) > 0$」を論理式で書き、その否定を導け。なぜ $x > 0$ という範囲自体は否定されないのか説明せよ。
+  \workspace[9em]
+\item $\exists x\ \bigl(P(x) \land Q(x)\bigr)$ と $\bigl(\exists x\ P(x)\bigr) \land \bigl(\exists x\ Q(x)\bigr)$ の意味の違いを、2つの方程式 $f(x) = 0$, $g(x) = 0$ の解を例に説明せよ。
+  \workspace[9em]
+\item ただ1つの存在「$\exists!\, y\ P(y)$」を、$\exists$ と $\forall$ だけを用いた論理式に分解せよ。
+  \workspace[7em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $\forall x \in (0, \infty),\ f(x) > 0$、すなわち $\forall x\ (x > 0 \Rightarrow f(x) > 0)$。\\
+  否定は $\exists x\ (x > 0 \land f(x) \leqq 0)$。
+  $\Rightarrow$ の否定が $\land$ になる（$\neg(A \Rightarrow B) \iff A \land \neg B$）ため、前提の範囲 $x > 0$ はそのまま残る。
+\item 前者は「同じ $x$ で両方を満たす（共通解をもつ）」、後者は「それぞれ別々に解をもつ」。$\exists$ は $\land$ に分配できない。
+\item 存在性と一意性の「かつ」：
+  \[ \bigl(\exists y\ P(y)\bigr) \land \bigl(\forall y_1, y_2\ (P(y_1) \land P(y_2) \Rightarrow y_1 = y_2)\bigr) \]
+\end{answers}
+\end{document}

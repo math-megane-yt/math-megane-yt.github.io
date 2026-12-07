@@ -1,0 +1,22 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{ep03b}{「少なくとも1つ」を「積 $=0$」に翻訳する}
+
+\begin{problems}
+\item 実数 $a$, $b$, $c$ が
+  \[ a + b + c = 2, \qquad abc = 2(ab + bc + ca) \]
+  を満たすとき、$a$, $b$, $c$ のうち少なくとも1つは $2$ であることを、「積 $=0$」への翻訳で証明せよ。
+  \workspace[18em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 「$a=2$ または $b=2$ または $c=2$」$\iff (a-2)(b-2)(c-2) = 0$ を示せばよい。
+  \begin{align*}
+    (a-2)(b-2)(c-2) &= abc - 2(ab+bc+ca) + 4(a+b+c) - 8 \\
+    &= 0 + 4 \cdot 2 - 8 = 0
+  \end{align*}
+  よって $a=2$ または $b=2$ または $c=2$。\hfill$\square$
+\end{answers}
+\end{document}

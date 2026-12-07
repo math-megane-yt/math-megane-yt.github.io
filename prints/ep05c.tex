@@ -1,0 +1,24 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{ep05c}{複素数平面の領域の像：極形式・合成写像・図形の束}
+
+\begin{problems}
+\item $1 \leqq |z| \leqq 2$ かつ $0 \leqq \arg z \leqq \dfrac{\pi}{3}$ を満たす領域に、反転 $w = \dfrac1z$ を施したときの像を求めよ。
+  \workspace[9em]
+\item 半円板 $|z - 1| \leqq 2$ かつ $\mathrm{Im}(z) \geqq 0$ のとき、$w = z^2 - 2z$ が描く領域を求めよ。
+  \workspace[9em]
+\item 半平面 $\mathrm{Re}(z) \geqq 1$ のとき、$w = \dfrac1z$ が描く領域を、縦線 $L_k$ の和集合として求めよ。
+  \workspace[9em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 反転 $w = \frac1z$ は極形式で半径 $r$ を $\frac1r$ に、偏角 $\theta$ を $-\theta$ に移す。外円と内円が入れ替わり、実軸対称に折り返される。\\
+  \textbf{答：扇形環 $\frac12 \leqq |w| \leqq 1$ かつ $-\frac{\pi}{3} \leqq \arg w \leqq 0$}
+\item $w + 1 = (z-1)^2$ と分解する。平行移動（$-1$）$\to$ 2乗（半径は2乗・偏角は2倍で、半円板が1周の円板に）$\to$ 平行移動（$-1$）と順に動かす。\\
+  \textbf{答：円板 $|w + 1| \leqq 4$}
+\item 半平面を縦線 $L_k\colon \mathrm{Re}(z) = k$（$k \geqq 1$）の和集合に分解する。各 $L_k$ は、原点と $\frac1k$ を直径の両端とする円 $C_k$（$w = 0$ を除く）に移る。\\
+  \textbf{答：$k \geqq 1$ の和集合で、円板 $\bigl|w - \frac12\bigr| \leqq \frac12$（ただし原点を除く）}
+\end{answers}
+\end{document}

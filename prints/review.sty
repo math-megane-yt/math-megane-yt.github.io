@@ -1,0 +1,50 @@
+% 復習プリント共通スタイル（website/prints/*.tex から \usepackage{review} で読み込む）
+% ※公開用のため著者名（本名）は入れない。プロジェクト規約により表記はチャンネル名と「早稲田数学科4年」まで。
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{review}
+
+\RequirePackage{amsmath,amssymb}
+\RequirePackage{enumitem}
+\RequirePackage{xcolor}
+\RequirePackage{tcolorbox}
+\tcbuselibrary{skins,breakable}
+\RequirePackage[hidelinks]{hyperref}
+
+\definecolor{megane}{HTML}{3F51B5}
+\definecolor{meganeLight}{HTML}{E8EAF6}
+\definecolor{answerGreen}{HTML}{2E7D32}
+
+\newcommand{\channelurl}{https://www.youtube.com/channel/UCrFpgXLXqwL1S8oWhUMIpfQ}
+
+% ページ下部：チャンネル名
+\ModifyPageStyle{plain}{nombre={\small\color{gray}大学数学のメガネ　復習プリント　\thepage}}
+\pagestyle{plain}
+
+% \printtitle{回ID}{タイトル}
+\newcommand{\printtitle}[2]{%
+  \begin{tcolorbox}[enhanced,colback=megane,colframe=megane,coltext=white,arc=2mm,boxsep=2mm]
+    {\small 大学数学のメガネ｜復習プリント　#1}\par\smallskip
+    {\Large\bfseries #2}
+  \end{tcolorbox}
+  \noindent{\small 名前\underline{\hspace{12em}}　　日付\underline{\hspace{8em}}\hfill
+  まず自力で解いてから解答ページへ}\par\medskip}
+
+% 問題リスト（各問のあとに解答スペースをとる）
+\newenvironment{problems}{%
+  \begin{enumerate}[label=\textbf{問\arabic*},leftmargin=3.2em,labelwidth=2.6em,labelsep=0.6em,align=left,itemsep=1.2em]}{\end{enumerate}}
+\newcommand{\workspace}[1][7em]{\par\vspace*{#1}}
+
+% 小問 (1)(2)…
+\newenvironment{subproblems}{%
+  \begin{enumerate}[label=(\arabic*),leftmargin=2.6em,labelwidth=2em,labelsep=0.6em,align=left,itemsep=0.3em,topsep=0.3em]}{\end{enumerate}}
+
+% 解答ページ
+\newcommand{\answerpage}{%
+  \clearpage
+  \begin{tcolorbox}[enhanced,colback=meganeLight,colframe=megane,arc=2mm]
+    {\large\bfseries 解答・ポイント}\hfill{\small\color{gray}\href{\channelurl}{YouTube「大学数学のメガネ」}}
+  \end{tcolorbox}}
+\newenvironment{answers}{%
+  \begin{enumerate}[label=\textbf{\color{answerGreen}問\arabic*},leftmargin=3.2em,labelwidth=2.6em,labelsep=0.6em,align=left,itemsep=0.9em]}{\end{enumerate}}
+
+\endinput

@@ -1,0 +1,32 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{ep09b}{3変数の写像を「次元落とし」で攻略する}
+
+\begin{problems}
+\item 1次独立な3つのベクトル $\vec a$, $\vec b$, $\vec c$ に対し、$\overrightarrow{\mathrm{OP}} = s\vec a + t\vec b + u\vec c$（$s, t, u \geqq 0$, $s + t + u \leqq 1$）を満たす点 P の存在範囲を、$u = k$ を固定する方法で求めよ。
+  \workspace[7em]
+\item 問1の条件を $s, t, u \geqq 0$, $1 \leqq s + t + u \leqq 2$ に変えたとき、点 P の存在範囲の体積は、四面体 OABC の体積の何倍か。
+  \workspace[6em]
+\item $x, y, z \geqq 0$, $x + y + z = 1$ のとき、$z = k$（$0 \leqq k \leqq 1$）を固定して、$x^2 + y^2$ のとりうる値の範囲を $k$ で表せ。
+  \workspace[7em]
+\item 問3の条件のもとで、$x^2 + y^2 + z^2$ の最大値と最小値を求めよ。また、そのときの $(x, y, z)$ を答えよ。
+  \workspace[7em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 1次独立より、P と $(s,t,u)$ は1対1に対応する。$u = k$ を固定すると
+  $\overrightarrow{\mathrm{OP}} - k\vec c = s\vec a + t\vec b$（$s, t \geqq 0$, $s + t \leqq 1 - k$）。
+  P は辺 OC, AC, BC を $k : 1-k$ に内分する3点を頂点とする三角形 $T_k$（平面 OAB に平行）の周と内部を動く。\\
+  \textbf{答：$0 \leqq k \leqq 1$ で $T_k$ を集めて、四面体 OABC の周および内部}
+\item $s + t + u = k$ を固定すると、P は三角形 ABC を O を中心に $k$ 倍に拡大した三角形上を動く。
+  $1 \leqq k \leqq 2$ で集めると三角すい台になり、体積は $2^3V - V = 7V$（$V$ は四面体 OABC の体積）。\quad\textbf{答：7倍}
+\item $x^2 + y^2 = (1-k)^2 - 2xy$。$xy = x(1-k-x)$（$0 \leqq x \leqq 1-k$）は $0$ 以上 $\frac{(1-k)^2}{4}$ 以下を動くので
+  \[ \frac{(1-k)^2}{2} \leqq x^2 + y^2 \leqq (1-k)^2 \]
+  範囲が $k$ に依存することを残すのがポイント。
+\item 最小値：$k^2 + \frac{(1-k)^2}{2} = \frac32\bigl(k - \frac13\bigr)^2 + \frac13$ の最小値 $\frac13$（$x = y = z = \frac13$）。\\
+  最大値：$k^2 + (1-k)^2 = 2k^2 - 2k + 1$ の $0 \leqq k \leqq 1$ での最大値 $1$（$(x,y,z) = (1,0,0)$ など）。\\
+  図形的には、三角形上の点と原点との距離の2乗で、垂線の足で最小、頂点で最大。
+\end{answers}
+\end{document}

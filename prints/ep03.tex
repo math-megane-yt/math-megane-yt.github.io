@@ -1,0 +1,30 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{ep03}{「少なくとも1つ」「すべて」とド・モルガンの法則}
+
+\begin{problems}
+\item 2つの2次方程式
+  \[ \text{①}\ x^2 + 2ax + 3a = 0, \qquad \text{②}\ x^2 + 4x + 2a = 0 \]
+  について、実数解をもつ $a$ の集合をそれぞれ $A_1$, $A_2$ とする。次の (1)〜(4) を満たす実数 $a$ の範囲を求めよ。
+  \begin{subproblems}
+  \item 両方とも実数解をもつ（$A_1 \cap A_2$）
+  \item 少なくとも1つが実数解をもつ（$A_1 \cup A_2$）
+  \item どちらも実数解をもたない（$(A_1 \cup A_2)^c$）
+  \item 少なくとも1つが虚数解をもつ（$(A_1 \cap A_2)^c$）
+  \end{subproblems}
+  \workspace[18em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 判別式より
+  \[ A_1 = \{a \mid a^2 - 3a \geqq 0\} = \{a \leqq 0 \ \text{または}\ a \geqq 3\}, \qquad A_2 = \{a \mid 4 - 2a \geqq 0\} = \{a \leqq 2\} \]
+  \begin{subproblems}
+  \item $a \leqq 0$
+  \item $a \leqq 2$ または $a \geqq 3$
+  \item (2) の補集合より $2 < a < 3$
+  \item (1) の補集合より $a > 0$
+  \end{subproblems}
+\end{answers}
+\end{document}

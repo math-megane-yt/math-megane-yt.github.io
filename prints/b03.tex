@@ -1,0 +1,19 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#03}{「文字で割ってはいけない」の正体}
+
+\begin{problems}
+\item $x^3 = 2x^2$ を、答えを消さずに解け。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 両辺を $x^2$ で割ると $x = 2$ だけが残り、$x = 0$ が消えてしまう。\\
+  文字で割ると「その文字 $\neq 0$ かつ」が付いて答えの円が狭くなり、$0$ になる場合の答えが消える。割らずに因数分解して「積が $0$ $\iff$ または」で拾う。
+  \[ x^3 = 2x^2 \iff x^2(x - 2) = 0 \iff x = 0 \ \text{または}\ x = 2 \]
+  \textbf{答：$x = 0,\ 2$}\\
+  （定数の文字で割るときは $0$ かどうかで場合分けする。$0$ にならない式なら割ってよい。）
+\end{answers}
+\end{document}

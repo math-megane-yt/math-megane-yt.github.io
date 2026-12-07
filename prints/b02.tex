@@ -1,0 +1,22 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#02}{なぜ「2乗したら検算」が必要なのか}
+
+\begin{problems}
+\item $\sqrt{x+6} = x$ を解け。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 両辺を2乗すると $x + 6 = x^2$、つまり $(x-3)(x+2) = 0$ で、候補は $x = 3,\ -2$。\\
+  2乗すると、プラスとマイナスの区別が消えるので、答えの円が広がることがある。2乗したあとの答えは\textbf{候補}なので、もとの式に入れて確かめる（検算）。
+  \begin{itemize}[leftmargin=1.5em]
+  \item $x = 3$：$\sqrt{9} = 3$ \ ○
+  \item $x = -2$：$\sqrt{4} = 2 \neq -2$ \ ×（2乗で増えた答え）
+  \end{itemize}
+  \textbf{答：$x = 3$}\\
+  なお、変形が戻せる（$\iff$）ときは、答えは増えも減りもしない。
+\end{answers}
+\end{document}

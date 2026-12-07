@@ -1,0 +1,25 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{ep06}{逆像法と実数解の配置条件}
+
+\begin{problems}
+\item $t$ がすべての実数を動くとき、直線 $y = 2tx - t^2$ が通過する領域を求めよ（各直線 $L_t$ の和集合として捉えること）。
+  \workspace[8em]
+\item $0 \leqq t \leqq 1$ のとき、直線 $y = 2tx - t^2$ が通過する領域を求めよ。
+  \workspace[10em]
+\item 2次方程式 $g(t) = t^2 - 2xt + y = 0$ が閉区間 $[0, 1]$ に少なくとも1つの実数解をもつ条件を、2つのパターン A・B の和集合として記述せよ。
+  \workspace[8em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $(x, y) \in \bigcup_{t \in \mathbb{R}} L_t \iff \exists t \in \mathbb{R},\ t^2 - 2xt + y = 0 \iff \dfrac{D}{4} = x^2 - y \geqq 0$。\\
+  \textbf{答：$y \leqq x^2$}（厳密には写像の像ではなく、直線群 $L_t$ の和集合を求める問題）
+\item $0 \leqq t \leqq 1$ の制限があると、$\frac{D}{4} \geqq 0$ だけでは $t<0$ や $t>1$ の解しかもたない点まで含んでしまう。
+  区間 $[0,1]$ 内に少なくとも1解が存在する条件（問3）へ絞り込む。
+\item \textbf{パターンA}（2解とも $[0,1]$ 内）：$x^2 - y \geqq 0$, \ $0 \leqq x \leqq 1$, \ $g(0) = y \geqq 0$, \ $g(1) = 1 - 2x + y \geqq 0$\\
+  \textbf{パターンB}（ちょうど1解）：$g(0)\,g(1) = y(y - 2x + 1) \leqq 0$\\
+  和集合 A $\cup$ B は、順像法（ep05）で求めた領域と完全に一致する。
+\end{answers}
+\end{document}

@@ -1,0 +1,25 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{ep08}{終点の存在範囲 $s\vec a + t\vec b$ と斜交座標}
+
+\begin{problems}
+\item 写像 $f\colon \mathbb{R}^2 \to \mathbb{R}^2$, $f(s,t) = s\vec a + t\vec b$ が全単射（1対1対応）になるための、2ベクトル $\vec a$, $\vec b$ の条件は何か。
+  \workspace[5em]
+\item 1次独立な $\vec a = \overrightarrow{\mathrm{OA}}$, $\vec b = \overrightarrow{\mathrm{OB}}$ に対し、$\overrightarrow{\mathrm{OP}} = s\vec a + t\vec b$ が $s \geqq 0$, $t \geqq 0$, $2s + 3t \leqq 6$ を満たすとき、点 P の存在範囲と、その面積と $\triangle\mathrm{OAB}$ の面積の比を求めよ。
+  \workspace[10em]
+\item 同じく $t \geqq 0$, $s - t \geqq 0$, $s + 2t \leqq 2$ を満たすとき、点 P の存在範囲の3頂点と、$\triangle\mathrm{OAB}$ との面積比を求めよ。
+  \workspace[10em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $\vec a$, $\vec b$ が1次独立であること（$\vec a \neq \vec 0$, $\vec b \neq \vec 0$, $\vec a \not\parallel \vec b$）。
+  平行だと2次元の格子が1本の直線につぶれ、単射性が失われる。
+\item $st$ 平面の直角三角形（頂点 $(0,0)$, $(3,0)$, $(0,2)$、面積 $3$）を斜交座標へ移す。\\
+  \textbf{答：O, $3\vec a$, $2\vec b$ を終点とする3点を頂点とする三角形の周および内部}。
+  $\triangle\mathrm{OAB}$ は $st$ 平面で面積 $\frac12$ なので、面積比は $3 : \frac12 = 6 : 1$。
+\item $st$ 平面の三角形の3頂点は $(0,0)$, $(2,0)$, $\bigl(\frac23, \frac23\bigr)$（面積 $\frac23$）。\\
+  \textbf{答：3頂点は O, $2\vec a$, $\frac23\vec a + \frac23\vec b$ の終点}。面積比は $\frac23 : \frac12 = 4 : 3$。
+\end{answers}
+\end{document}

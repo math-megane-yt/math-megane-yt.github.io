@@ -1,0 +1,27 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{ep06d}{置換の正体：写像の分解 $f = h \circ g$ と $\mathrm{Im}\,f = h(\mathrm{Im}\,g)$}
+
+\begin{problems}
+\item 合成写像 $f = h \circ g$（$g\colon A \to B$, $h\colon \mathrm{Im}\,g \to D$）について、$y \in \mathrm{Im}\,f$ から $y \in h(\mathrm{Im}\,g)$ までの同値の鎖を書け。
+  \workspace[6em]
+\item $0 \leqq \theta < 2\pi$ のとき、$y = \sin\theta + \cos\theta + \sin\theta\cos\theta$ の最大値と最小値を、写像 $g$ と $h$ の定義域・像を明記して求めよ。
+  \workspace[11em]
+\item 円 $C\colon x^2 + y^2 = 2$ 上の点 $(x, y)$ に対し、$z = x + y + xy$ の最大値と最小値を、$u = x + y$ の像 $\mathrm{Im}\,g$ を確定させて求めよ。
+  \workspace[11em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $y \in \mathrm{Im}\,f \iff \exists x \in A,\ h(g(x)) = y \iff \exists t \in \mathrm{Im}\,g,\ h(t) = y \iff y \in h(\mathrm{Im}\,g)$
+\item $g\colon [0, 2\pi) \to \mathbb{R}$, $t = \sin\theta + \cos\theta$ の像は $\mathrm{Im}\,g = [-\sqrt2,\ \sqrt2]$。
+  $\sin\theta\cos\theta = \frac{t^2 - 1}{2}$ より
+  \[ h\colon [-\sqrt2, \sqrt2] \to \mathbb{R}, \quad h(t) = \frac12 (t+1)^2 - 1 \]
+  \textbf{答：最小値 $-1$（$t = -1$）、最大値 $\frac12 + \sqrt2$（$t = \sqrt2$）}
+\item $g\colon C \to \mathbb{R}$, $u = x + y$ について $v = xy = \frac{u^2 - 2}{2}$。
+  $x, y$ が実数である条件 $u^2 - 4v \geqq 0$ より $\mathrm{Im}\,g = [-2,\ 2]$。
+  \[ h(u) = u + \frac{u^2 - 2}{2} = \frac12 (u+1)^2 - \frac32 \]
+  \textbf{答：最小値 $-\frac32$（$u = -1$）、最大値 $3$（$u = 2$）}
+\end{answers}
+\end{document}

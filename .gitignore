@@ -1,0 +1,5 @@
+.venv/
+site/
+prints/build/
+.DS_Store
+__pycache__/

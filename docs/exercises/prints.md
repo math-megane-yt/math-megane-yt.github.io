@@ -1,0 +1,51 @@
+<!-- 自動生成ファイル（scripts/sync_site.py）。直接編集せず、元のメタデータを直してから再実行すること。 -->
+
+
+# 復習プリント（PDF）
+
+各回の復習問題を、印刷して書き込める PDF にしました。1ページ目が問題と解答スペース、最後のページが解答・ポイントです。
+
+## 入門講座（案B）
+
+| 回 | タイトル | PDF |
+| :---: | :--- | :---: |
+| b01 | [必要条件・十分条件が覚えられない人へ｜円の大きさだけで1から丁寧に](../planb/b01.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b01_review.pdf) |
+| b02 | [なぜ「2乗したら検算」が必要なのか｜答えが増える理由を円の図で1から](../planb/b02.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b02_review.pdf) |
+| b02b | [「かつ」と「または」を円の重なりで読む｜積が0・2乗の和が0の書きかえまで1から](../planb/b02b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b02b_review.pdf) |
+| b03 | [「文字で割ってはいけない」の正体｜割ると答えの円が狭くなる理由を1から](../planb/b03.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b03_review.pdf) |
+| b03b | [式変形を「⇔」でつなぐ｜条件を持ち運ぶ同値変形を1から](../planb/b03b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b03b_review.pdf) |
+| b04 | [「すべての」と「ある」を数字の実験だけで理解する](../planb/b04.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b04_review.pdf) |
+| b05 | [「すべて」と「ある」が2つ重なる文は順番が命](../planb/b05.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b05_review.pdf) |
+
+## β版
+
+| 回 | タイトル | PDF |
+| :---: | :--- | :---: |
+| ep01 | [必要条件・十分条件は暗記するな。絶対値不等式が「集合の包含」だけで一発で見える理由](../beta/ep01.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep01_review.pdf) |
+| ep01b | [なぜ両辺の2乗で「同値」が崩れるのか？無理方程式 √(x+2)=x の検算がいらなくなる視点](../beta/ep01b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep01b_review.pdf) |
+| ep01c | [なぜ文字で割ると大減点されるのか？同値変形が崩れる「集合の収縮」を図解で暴く](../beta/ep01c.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep01c_review.pdf) |
+| ep02 | [なぜ文字固定の順番で迷うのか？∀と∃の2次元グラフで「予選決勝法」の正体を見抜く](../beta/ep02.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep02_review.pdf) |
+| ep02b | [「すべてのxにあるy」が一発でわかる！\|x-y\|≦a を数直線のゲームで解く∀・∃入門](../beta/ep02b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep02b_review.pdf) |
+| ep02c | [値域の包含関係が直感でわかる！直線を回すだけで解ける「∀と∃」の入試頻出パターン](../beta/ep02c.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep02c_review.pdf) |
+| ep03 | [「少なくとも1つ」「すべて」をド・モルガンの法則で一瞬で処理する](../beta/ep03.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep03_review.pdf) |
+| ep03b | [「少なくとも1つは1」を式にする最強ワザ｜積 = 0（∪）vs 平方和 = 0（∩）](../beta/ep03b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep03b_review.pdf) |
+| ep03c | [サイコロ3回でわかる「ド・モルガンの法則」と「すべて同じではない」の罠](../beta/ep03c.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep03c_review.pdf) |
+| ep04 | [逆関数で「定義域・値域の制限」を落として減点される理由｜写像の像 Im f で整理する](../beta/ep04.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep04_review.pdf) |
+| ep04b | [軌跡の「代入して文字消去」で除外点・変域を落として減点される罠｜存在条件の同値変形](../beta/ep04b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep04b_review.pdf) |
+| ep04c | [複素数平面の軌跡で「除外点」を落として減点される理由｜複素写像 w=f(z) と逆像の引き戻し](../beta/ep04c.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep04c_review.pdf) |
+| ep05 | [通過領域の「1文字固定」で端点・境界を落とす理由｜順像法 Im f ＝ ⋃ D(t) で実数・複素数を統一](../beta/ep05.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep05_review.pdf) |
+| ep05b | [2変数写像・線分の通過領域で「変域の切り替わり」を落とす理由｜定義域を可視化して対応を考える順像法](../beta/ep05b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep05b_review.pdf) |
+| ep05c | [複素数平面の領域の像を「式変形だけで解いて詰む」理由｜極形式・合成写像・図形の束で追う幾何的順像法](../beta/ep05c.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep05c_review.pdf) |
+| ep06 | [逆像法で「判別式 D≧0 だけ」書いて減点される落とし穴｜実数解の配置条件を逆像で透視する](../beta/ep06.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep06_review.pdf) |
+| ep06b | [2変数写像 (x＋y, xy) の像を「場合分けゼロ」で一撃する｜真の写像 f: D→ℝ² の逆像法](../beta/ep06b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep06b_review.pdf) |
+| ep06c | [三角・指数・3次関数の「存在条件」で判別式が使えず手が止まる理由｜単位円 S¹ と増減表への逆像引き戻し](../beta/ep06c.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep06c_review.pdf) |
+| ep06d | [置換で「t の変域」を落として最大・最小を誤答する理由｜写像の分解 f＝h∘g と像の引き継ぎ Im f＝h(Im g)](../beta/ep06d.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep06d_review.pdf) |
+| ep07 | [順像法と逆像法で「どっちを選ぶか」迷って時間が溶ける理由｜定義の同値鎖と最強の選球眼](../beta/ep07.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep07_review.pdf) |
+| ep08 | [終点存在範囲 s a＋t b で手が止まる本当の理由｜写像 f(s, t) と「基底・斜交座標」のメガネ](../beta/ep08.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep08_review.pdf) |
+| ep09 | [空間の通過領域で「断面を切る順番」を誤って詰む人へ｜東大頻出型を射影と切り口で整理する](../beta/ep09.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep09_review.pdf) |
+| ep09b | [3変数の最大・最小や空間ベクトルの存在範囲で手が止まる理由｜定義域 ℝ³ の写像を「次元落とし」で攻略](../beta/ep09b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep09b_review.pdf) |
+| ep10 | [極限・漸化式で「収束を決めつけて減点される」罠｜単調性と連続性で押さえる入試の論証](../beta/ep10.md) | [:material-file-pdf-box: PDF](../exercises/pdf/ep10_review.pdf) |
+| phase1_complete | [論理と集合のOSインストール｜同値変形・論理式の読み方・無限集合族とド・モルガン（全34シーン）](../beta/phase1_complete.md) | [:material-file-pdf-box: PDF](../exercises/pdf/phase1_complete_review.pdf) |
+| phase1_logic_complete | [「すべての・ある」の否定と範囲で減点される理由｜∀・∃・∃!の文法を1本で完全整理](../beta/phase1_logic_complete.md) | [:material-file-pdf-box: PDF](../exercises/pdf/phase1_logic_complete_review.pdf) |
+| phase1_supplement | [重要同値変形まとめ｜代入原理・存在条件の消去・対称式](../beta/phase1_supplement.md) | [:material-file-pdf-box: PDF](../exercises/pdf/phase1_supplement_review.pdf) |
+| phase2_complete | [写像と順像法・逆像法の OS｜「定義域 D」と「⋃ vs ∃」を1本で完全体系化](../beta/phase2_complete.md) | [:material-file-pdf-box: PDF](../exercises/pdf/phase2_complete_review.pdf) |

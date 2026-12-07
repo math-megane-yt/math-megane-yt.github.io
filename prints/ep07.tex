@@ -1,0 +1,31 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{ep07}{順像法と逆像法の選び方}
+
+\begin{problems}
+\item 「写像の像」と「集合族の和集合（通過領域）」について、順像法と逆像法を結ぶ2本の定義の同値の鎖を書け。
+  \workspace[6em]
+\item 実数 $t$ が動くとき、直線 $(1-t^2)x + 2ty - (1+t^2) = 0$ の通過領域を、最高次の係数が $0$ になる場合（除外点）も含めて求めよ。
+  \workspace[11em]
+\item 正方形 $D = \{(x,y) \in \mathbb{R}^2 \mid 0 \leqq x \leqq 1,\ 0 \leqq y \leqq 1\}$ 上の写像 $f\colon D \to \mathbb{R}^2$, $f(x,y) = (x+y,\ x^2-y^2)$ の像 $\mathrm{Im}\,f$ を、$u = x+y$ を固定する順像法で求めよ。
+  \workspace[11em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item ① $w \in \mathrm{Im}\,f \iff \exists p \in D,\ f(p) = w \iff f^{-1}(w) \cap D \neq \varnothing$\\
+  ② $(x,y) \in \bigcup_{t \in I} D(t) \iff \exists t \in I,\ (x,y) \in D(t)$
+\item $t$ について整理すると $(x+1)t^2 - 2yt + (1-x) = 0$。
+  \begin{itemize}[leftmargin=1.5em]
+  \item $x \neq -1$ のとき：実数解をもつ条件は $\frac{D}{4} = y^2 - (x+1)(1-x) = x^2 + y^2 - 1 \geqq 0$。
+  \item $x = -1$ のとき：$-2ty + 2 = 0$ が実数解 $t$ をもつ条件は $y \neq 0$。
+  \end{itemize}
+  \textbf{答：$x^2 + y^2 \geqq 1$（ただし点 $(-1, 0)$ を除く）}
+\item $u = x + y$ を固定すると $v = x^2 - y^2 = u(2x - u)$。
+  \begin{itemize}[leftmargin=1.5em]
+  \item $0 \leqq u \leqq 1$ のとき、$0 \leqq x \leqq u$ より $-u^2 \leqq v \leqq u^2$
+  \item $1 < u \leqq 2$ のとき、$u - 1 \leqq x \leqq 1$ より $u(u-2) \leqq v \leqq u(2-u)$
+  \end{itemize}
+\end{answers}
+\end{document}

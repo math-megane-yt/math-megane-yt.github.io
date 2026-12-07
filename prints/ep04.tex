@@ -1,0 +1,25 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{ep04}{写像の像 $\mathrm{Im}\,f$ と逆関数・定義域の制限}
+
+\begin{problems}
+\item 写像 $f\colon X \to Y$ の定義（全域性・一意性）を論理式で書き、円 $x^2 + y^2 = 1$ が（$x$ から $y$ への）写像にならない理由を説明せよ。
+  \workspace[8em]
+\item $f(x) = x^2$（$f\colon \mathbb{R} \to \mathbb{R}$）について、逆像 $f^{-1}(4)$ と $f^{-1}(-1)$ を集合として求めよ。また、逆写像が存在しないのに逆像を定義できる理由を述べよ。
+  \workspace[8em]
+\item 2次関数 $f(x) = x^2 - 2x$（$x \geqq a$）が逆関数をもつ定数 $a$ の範囲と、$a=1$ のときの逆関数を定義域とともに求めよ。
+  \workspace[8em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $\forall x \in X,\ \exists!\, y \in Y,\ y = f(x)$。\\
+  円は1つの $x$（$-1<x<1$）に2つの $y$ が対応するので、一意性（縦線テスト）を満たさず写像ではない。
+\item $f^{-1}(4) = \{-2,\ 2\}$, \quad $f^{-1}(-1) = \varnothing$。\\
+  逆像は「$y$ に送られる元の集合」なので常に定義できる。全単射のときだけ要素が1個に絞られ、逆写像の値として取り出せる。
+\item $f(x) = (x-1)^2 - 1$ が単射になる条件より $a \geqq 1$。\\
+  $a = 1$ のとき、$y = (x-1)^2 - 1$（$x \geqq 1$）を $x$ について解くと $x = 1 + \sqrt{y+1}$。よって
+  \[ f^{-1}(x) = 1 + \sqrt{x+1} \quad (x \geqq -1) \]
+\end{answers}
+\end{document}

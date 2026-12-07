@@ -1,0 +1,33 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#05}{「すべて」と「ある」が2つ重なる文は順番が命}
+
+\begin{problems}
+\item $x$, $y$ は $1, 2, 3$ のどれかとする。
+  \begin{subproblems}
+  \item すべての $x$ に対して、$x \neq y$ となる $y$ はあるか。
+  \item ある $y$ が、すべての $x$ に対して $x \neq y$ を満たすか。
+  \end{subproblems}
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $x \neq y$ のマスに○を付けた表（横が $x$、縦が $y$）で考える。
+  \begin{center}
+  \begin{tabular}{c|ccc}
+    $y \backslash x$ & $1$ & $2$ & $3$ \\ \hline
+    $1$ & × & ○ & ○ \\
+    $2$ & ○ & × & ○ \\
+    $3$ & ○ & ○ & ×
+  \end{tabular}
+  \end{center}
+  \begin{subproblems}
+  \item $y$ は $x$ ごとに選び直してよい。どの縦の列にも○があるので\textbf{真}（例：$x=1$ なら $y=2$）。
+  \item $y$ を先に1つ決める。全部○の横の行がないので\textbf{偽}（どの $y$ も、$x = y$ のときに失敗する）。
+  \end{subproblems}
+  (2) が真なら (1) も真だが、逆は成り立たない。記号では\\
+  (1) $\forall x\ \exists y,\ x \neq y$、\quad (2) $\exists y\ \forall x,\ x \neq y$\quad（左から順に決めて読む）。
+\end{answers}
+\end{document}

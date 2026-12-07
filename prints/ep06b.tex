@@ -1,0 +1,23 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{ep06b}{2変数写像 $(x+y,\ xy)$ の像を逆像法で求める}
+
+\begin{problems}
+\item 写像 $f\colon D \to Y$ について、出力 $w$ が像 $\mathrm{Im}\,f$ に属することと同値な「存在条件」および「逆像」の式を書け。
+  \workspace[5em]
+\item 正方形 $D\colon 0 \leqq x \leqq 1,\ 0 \leqq y \leqq 1$ における写像 $(u, v) = (x+y,\ xy)$ の像を、2次方程式の解の配置を用いて場合分けゼロで求めよ。
+  \workspace[11em]
+\item 非対称な長方形 $D\colon 0 \leqq x \leqq 1,\ 0 \leqq y \leqq 2$ における写像 $(u, v) = (x+y,\ xy)$ の像を求めるとき、2解 $\alpha \leqq \beta$ が満たすべき配置の2パターンを挙げよ。
+  \workspace[9em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $w \in \mathrm{Im}\,f \iff \exists p \in D,\ f(p) = w \iff f^{-1}(w) \cap D \neq \varnothing$
+\item $x, y$ は $g(t) = t^2 - ut + v = 0$ の2解。これが $[0,1]$ に2実数解（重解を含む）をもつ条件は
+  \[ u^2 - 4v \geqq 0 \ \land\ 0 \leqq \frac{u}{2} \leqq 1 \ \land\ g(0) = v \geqq 0 \ \land\ g(1) = 1 - u + v \geqq 0 \]
+\item \textbf{パターン1}：2解とも $[0,1]$ 内。\\
+  \textbf{パターン2}：$[0,1]$ に1解、$[1,2]$ に1解。$g(0) \geqq 0 \land g(1) \leqq 0 \land g(2) \geqq 0$（中間値の定理より $D \geqq 0$ は自動的に成り立つ）。
+\end{answers}
+\end{document}

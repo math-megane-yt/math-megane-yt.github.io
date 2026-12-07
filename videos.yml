@@ -1,0 +1,8 @@
+# YouTube に公開した動画の URL を「回のID: URL」の形で書く。
+# 書いた回は、サイトのページに動画が埋め込まれる（書いていない回はサムネイルを表示）。
+# 書いたら `.venv/bin/python scripts/sync_site.py` を実行して反映する。
+#
+# 例：
+# ep01: https://youtu.be/XXXXXXXXXXX
+# b01: https://www.youtube.com/watch?v=XXXXXXXXXXX
+

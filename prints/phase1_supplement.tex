@@ -1,0 +1,25 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{Phase 1 補講}{重要同値変形：代入原理・存在条件の消去・対称式}
+
+\begin{problems}
+\item 連立方程式「$A = 0$ かつ $B = 0$」を「$A = 0$ かつ $A + kB = 0$」と同値変形するとき、$k$ に必要な条件は何か。
+  \workspace[6em]
+\item $\exists y\ \bigl(y = f(x) \text{ かつ } g(x, y) = 0\bigr)$ が $g\bigl(x, f(x)\bigr) = 0$ と同値になるのはなぜか。代入原理との違いを説明せよ。
+  \workspace[8em]
+\item 実数 $x$, $y$ が $x^2 + y^2 = 1$ を満たすとき、$x + y + xy$ の最大値と最小値を同値変形で求めよ。
+  \workspace[11em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $k \neq 0$。$k = 0$ だと $B = 0$ の情報が完全に失われ、真理集合が膨張する。
+\item $\exists y$ が付いているので、「条件を満たす $y$ が存在する」ことだけが必要。
+  $y = f(x)$ がその $y$ の存在を自動で保証してくれるので、$y$ を消去できる。
+  （代入原理 $y = f(x) \land g(x,y) = 0 \iff y = f(x) \land g(x, f(x)) = 0$ では、$y = f(x)$ を捨てられない。）
+\item $s = x + y$, $p = xy$ とおくと $p = \frac{s^2 - 1}{2}$。$x, y$ が実数である条件 $s^2 - 4p \geqq 0$ より $-\sqrt2 \leqq s \leqq \sqrt2$。
+  \[ x + y + xy = s + \frac{s^2 - 1}{2} = \frac12 (s + 1)^2 - 1 \]
+  \textbf{答：最大値 $\sqrt2 + \frac12$（$s = \sqrt2$）、最小値 $-1$（$s = -1$）}
+\end{answers}
+\end{document}

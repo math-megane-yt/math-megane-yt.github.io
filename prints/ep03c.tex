@@ -1,0 +1,24 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{ep03c}{余事象とド・モルガン：「すべて同じではない」の罠}
+
+\begin{problems}
+\item $1$〜$4$ の数字を重複を許して3回選び $(a, b, c)$ を作る（全体 $4^3 = 64$ 通り）。次を求めよ。
+  \begin{subproblems}
+  \item 少なくとも1回は $4$ が出る場合の数
+  \item $a$, $b$, $c$ がすべて同じではない場合の数（「すべて異なる」との違いも確認せよ）
+  \end{subproblems}
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item
+  \begin{subproblems}
+  \item 補集合「3回とも $4$ 以外」が $3^3 = 27$ 通りなので、$64 - 27 = 37$ 通り。
+  \item 「すべて同じではない」$= \neg(a=b=c)$。補集合「すべて同じ」が $4$ 通りなので、$64 - 4 = 60$ 通り。\\
+    「すべて異なる」は $4 \times 3 \times 2 = 24$ 通りで、別物である。
+  \end{subproblems}
+\end{answers}
+\end{document}

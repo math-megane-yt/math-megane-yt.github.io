@@ -1,0 +1,31 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#04}{「すべての」と「ある」を数字の実験で理解する}
+
+\begin{problems}
+\item $x$ は $1, 2, 3, 4$ のどれかとする。
+  \begin{subproblems}
+  \item すべての $x$ で $x^2 - 5x + 6 \geqq 0$ か。
+  \item $x^2 - 5x + 6 < 0$ となる $x$ はあるか。
+  \end{subproblems}
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 表を作って全部のマスを調べる。
+  \begin{center}
+  \begin{tabular}{c|cccc}
+    $x$ & $1$ & $2$ & $3$ & $4$ \\ \hline
+    $x^2 - 5x + 6$ & $2$ & $0$ & $0$ & $2$ \\
+    $\geqq 0$ か & ○ & ○ & ○ & ○
+  \end{tabular}
+  \end{center}
+  \begin{subproblems}
+  \item 全部のマスが○なので\textbf{真}（成り立つ）。「すべて」の文は、×（反例）が1つでもあれば偽。
+  \item $< 0$ となるマスは1つもないので、\textbf{そのような $x$ はない}（偽）。「ある」の文は、○（例）が1つでもあれば真。
+  \end{subproblems}
+  記号では、(1) は $\forall x \in \{1,2,3,4\},\ x^2 - 5x + 6 \geqq 0$、(2) は $\exists x \in \{1,2,3,4\},\ x^2 - 5x + 6 < 0$ と書く。
+\end{answers}
+\end{document}

@@ -1,0 +1,26 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{ep02}{「すべて $\forall$」と「ある $\exists$」の順序と予選決勝法}
+
+\begin{problems}
+\item $0 \leqq x \leqq 4$, $0 \leqq a \leqq 4$ とする。次の (1), (2) をそれぞれ満たす実数 $k$ の値の範囲を、「先手・後手（文字の固定）」を意識して求めよ。
+  \begin{subproblems}
+  \item すべての $x$ に対して、ある $a$ が存在して $x^2 - 2ax + 4a \leqq k$
+  \item ある $a$ が存在して、すべての $x$ に対して $x^2 - 2ax + 4a \leqq k$
+  \end{subproblems}
+  \workspace[22em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item
+  \begin{subproblems}
+  \item $x$ を固定し、$a$ の1次関数 $x^2 + 2(2-x)a$ の最小値 $m(x)$ をとる。
+    \[ m(x) = \begin{cases} x^2 & (0 \leqq x \leqq 2) \\ (x-4)^2 & (2 \leqq x \leqq 4) \end{cases} \]
+    すべての $x$ で $m(x) \leqq k$ となればよいので、最大値 $m(2) = 4 \leqq k$。\quad\textbf{答：$k \geqq 4$}
+  \item $a$ を固定し、$x$ の2次関数の最大値（端点でとる）$M(a) = \max(4a,\ 16-4a)$ をとる。
+    ある $a$ で $M(a) \leqq k$ となればよいので、最小値 $M(2) = 8 \leqq k$。\quad\textbf{答：$k \geqq 8$}
+  \end{subproblems}
+\end{answers}
+\end{document}

@@ -1,0 +1,87 @@
+site_name: 大学数学のメガネ
+site_description: 難関大志望の高校生向け「高校数学×大学数学の視点」解説チャンネルの公式サイト
+# GitHub Pages で公開したら、そのURLに書き換える（例：https://<ユーザー名>.github.io/math-megane/）
+# site_url: https://example.github.io/math-megane/
+
+theme:
+  name: material
+  language: ja
+  logo: assets/channel_icon.png
+  favicon: assets/channel_icon.png
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: ダークモードに切り替え
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: ライトモードに切り替え
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - search.highlight
+    - content.tabs.link
+
+nav:
+  - ホーム: index.md
+  - 入門講座（案B）:
+      - planb/index.md
+      - 講義リスト（全41回）: planb/roadmap.md
+      - 公開済みの回: planb/episodes.md
+  - β版:
+      - beta/index.md
+  - 演習問題:
+      - exercises/index.md
+      - 復習問題まとめ: exercises/review.md
+      - 復習プリント（PDF）: exercises/prints.md
+      - 演習プリント:
+          - 必要条件・十分条件と同値変形: exercises/ex01_equivalence.md
+  - このチャンネルについて: about.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+# ページ下部の SNS アイコン
+extra:
+  social:
+    - icon: fontawesome/brands/youtube
+      link: https://www.youtube.com/channel/UCrFpgXLXqwL1S8oWhUMIpfQ
+      name: YouTube「大学数学のメガネ」
+    - icon: fontawesome/brands/x-twitter
+      link: https://x.com/math_megane_yt
+      name: X（旧Twitter）
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js
+
+extra_css:
+  - stylesheets/extra.css
+
+# 各回のページはメニューに並べず、一覧ページのカードから開く
+not_in_nav: |
+  /beta/*.md
+  /planb/b*.md

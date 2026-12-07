@@ -1,0 +1,24 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#03b}{式変形を「$\iff$」でつなぐ}
+
+\begin{problems}
+\item $\sqrt{2x+3} = x$ を、$\iff$ だけでつないで解け。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $\iff$ は、答えの円（答えの集まり）がぴったり同じであること。
+  2乗のように円が広がる変形には「かつ $x \geqq 0$」などの条件を足す。足した条件は使い終わるまで毎行持ち運ぶ。
+  \begin{align*}
+    \sqrt{2x+3} = x
+    &\iff 2x + 3 = x^2 \ \text{かつ}\ x \geqq 0 && (\because\ \text{左辺は } 0 \text{ 以上}) \\
+    &\iff (x-3)(x+1) = 0 \ \text{かつ}\ x \geqq 0 \\
+    &\iff (x = 3 \ \text{または}\ x = -1) \ \text{かつ}\ x \geqq 0 \\
+    &\iff x = 3
+  \end{align*}
+  \textbf{答：$x = 3$}（検算なしで、答えが増えていないことが保証される）
+\end{answers}
+\end{document}

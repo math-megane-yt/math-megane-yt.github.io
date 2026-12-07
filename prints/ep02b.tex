@@ -1,0 +1,23 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{ep02b}{数直線の追いかけっこで $\forall$・$\exists$ を理解する}
+
+\begin{problems}
+\item 区間 $0 \leqq x \leqq 6$, $0 \leqq y \leqq 6$ で距離の条件 $|x-y| \leqq a$ を考える。追いかけっこのイメージと記号 $\forall$, $\exists$ を使って、次が真となる実数 $a$ の範囲を求めよ。
+  \begin{subproblems}
+  \item $\forall x \in [0,6],\ \exists y \in [0,6],\ |x-y| \leqq a$
+  \item $\exists y \in [0,6],\ \forall x \in [0,6],\ |x-y| \leqq a$
+  \end{subproblems}
+  \workspace[18em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item
+  \begin{subproblems}
+  \item 後手の $y$ は先手 $x$ を見てから選べる。$y = x$ と同じ場所に立てば距離 $0$。\quad\textbf{答：$a \geqq 0$}
+  \item 先手の $y$ は、すべての $x$ に対応できる場所に先に立たなければならない。ど真ん中 $y=3$ に立っても両端 $0$, $6$ までの距離は $3$。\quad\textbf{答：$a \geqq 3$}
+  \end{subproblems}
+\end{answers}
+\end{document}

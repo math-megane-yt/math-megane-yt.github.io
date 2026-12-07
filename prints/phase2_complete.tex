@@ -1,0 +1,26 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{Phase 2 完全講義}{写像と順像法・逆像法のOS}
+
+\begin{problems}
+\item 写像 $f\colon A \to B$ が満たすべき2つの条件（全域性・一意性）と、順像法・逆像法を結ぶ2本の定義の同値の鎖を書け。
+  \workspace[8em]
+\item 直線 $y = 2tx - t^2$（$0 \leqq t \leqq 1$）の通過領域を、$x$ 固定の順像法と、2次方程式の解の配置による逆像法の両方で確認せよ。
+  \workspace[11em]
+\item 正方形 $D = \{(x,y) \in \mathbb{R}^2 \mid 0 \leqq x \leqq 1,\ 0 \leqq y \leqq 1\}$ 上の写像 $f\colon D \to \mathbb{R}^2$, $f(x,y) = (x+y,\ xy)$ の像 $\mathrm{Im}\,f$ を、逆像法（パターンAのみ）で場合分けゼロで求めよ。
+  \workspace[10em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $\forall x \in A,\ \exists!\, y \in B,\ f(x) = y$。同値の鎖は\\
+  ① $w \in \mathrm{Im}\,f \iff \exists p \in D,\ f(p) = w \iff f^{-1}(w) \cap D \neq \varnothing$\\
+  ② $(x,y) \in \bigcup_{t \in I} D(t) \iff \exists t \in I,\ (x,y) \in D(t)$
+\item 順像法は $g(t) = -(t - x)^2 + x^2$（$0 \leqq t \leqq 1$）の最大・最小を、軸 $t = x$ の位置で3つに場合分け。
+  逆像法は $t^2 - 2xt + y = 0$ が $[0,1]$ に少なくとも1解をもつ条件（パターンA $\cup$ パターンB）。両者は完全に一致する。
+\item $(u,v) \in \mathrm{Im}\,f \iff \exists (x,y) \in D,\ (x + y = u \land xy = v)$\\
+  $\iff t^2 - ut + v = 0$ が $[0,1]$ に2実数解（重解を含む）をもつ
+  \[ \iff u^2 - 4v \geqq 0 \ \land\ 0 \leqq \frac{u}{2} \leqq 1 \ \land\ v \geqq 0 \ \land\ 1 - u + v \geqq 0 \]
+\end{answers}
+\end{document}

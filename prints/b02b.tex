@@ -1,0 +1,25 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#02b}{「かつ」と「または」を円の重なりで読む}
+
+\begin{problems}
+\item 次の (1), (2) を、それぞれ「かつ」「または」を使って書け。
+  \begin{subproblems}
+  \item $(2x-1)(x+3) = 0$ の答え
+  \item $(x+3)^2 + (y-1)^2 = 0$ を満たす $x$, $y$
+  \end{subproblems}
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 「かつ」は両方に当てはまる（円の重なった部分 $P \cap Q$）、「または」は少なくとも片方に当てはまる（合わせた部分 $P \cup Q$、両方の場合も含む）。
+  \begin{subproblems}
+  \item 積が $0$ なら「または」：
+    \[ (2x-1)(x+3) = 0 \iff 2x - 1 = 0 \ \text{または}\ x + 3 = 0 \iff x = \tfrac12 \ \text{または}\ x = -3 \]
+  \item 2乗の和が $0$ なら「かつ」（2乗はどちらも $0$ 以上なので、両方 $0$ のときだけ和が $0$）：
+    \[ (x+3)^2 + (y-1)^2 = 0 \iff x + 3 = 0 \ \text{かつ}\ y - 1 = 0 \iff x = -3 \ \text{かつ}\ y = 1 \]
+  \end{subproblems}
+\end{answers}
+\end{document}

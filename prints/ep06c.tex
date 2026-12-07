@@ -1,0 +1,27 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{ep06c}{判別式が使えない存在条件：単位円と増減表への引き戻し}
+
+\begin{problems}
+\item $0 \leqq \theta \leqq \dfrac{\pi}{2}$ のとき、直線 $x\cos\theta + y\sin\theta = 1$ の通過領域を、第1象限の単位円弧との共有点条件へ引き戻して求めよ。
+  \workspace[10em]
+\item 実数 $t$ が動くとき、直線 $y = 2^t x - 4^t$ の通過領域を、$u = 2^t > 0$ へ置換して求めよ（境界 $y=0$ の扱いに注意）。
+  \workspace[10em]
+\item $t \geqq 0$ が動くとき、直線 $y = t^3 - 3xt$ の通過領域を、$f(t) = t^3 - 3xt - y$ の増減表を用いて求めよ。
+  \workspace[10em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $(x-1)(y-1) \leqq 0$ \ または \ $\bigl(0 \leqq x \leqq 1 \land 0 \leqq y \leqq 1 \land x^2 + y^2 \geqq 1\bigr)$。\\
+  円弧の端点 $(1,0)$, $(0,1)$ が直線 $xX + yY = 1$ の反対側にあるパターンAと、2端点とも原点側で、原点からの距離が $1$ 以下のパターンBの和集合。
+\item $u^2 - xu + y = 0$ が正の解 $u$ をもつ条件を求める。\\
+  \textbf{答：$x \leqq 0$ のとき $y < 0$、\ $x > 0$ のとき $y \leqq \dfrac{x^2}{4}$}\\
+  $y = 0$ のとき $u(u - x) = 0$ が正の解をもつ条件は $x > 0$ なので、原点 $(0,0)$ と負の $x$ 軸は除外される。
+\item $f(t) = 0$ が $t \geqq 0$ に解をもつ $\iff$ $t \geqq 0$ での最小値 $\leqq 0$（$f(t) \to \infty$ なので）。\\
+  $x \leqq 0$ のとき $f$ は単調増加で最小値 $f(0) = -y$。\
+  $x > 0$ のとき $t = \sqrt{x}$ で最小値 $-2x\sqrt{x} - y$。\\
+  \textbf{答：$x \leqq 0$ のとき $y \geqq 0$、\ $x > 0$ のとき $y \geqq -2x\sqrt{x}$}
+\end{answers}
+\end{document}

@@ -1,0 +1,24 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{ep01c}{文字で割る罠と「集合の収縮」}
+
+\begin{problems}
+\item 次の (1), (2) について、文字で割らずに同値変形（$\iff$）で答えを求めよ。
+  \begin{subproblems}
+  \item 方程式 $x^2 = 3x$
+  \item 座標平面上で方程式 $x^2 + xy = 2x$ が表す図形
+  \end{subproblems}
+  \workspace[18em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 共通因数で割ると、「割る数 $=0$」の集合が丸ごと消える（収縮する）。因数分解して「積 $=0$」にする。
+  \begin{subproblems}
+  \item $x^2 = 3x \iff x(x-3) = 0 \iff x = 0 \ \text{または}\ x = 3$
+  \item $x^2+xy = 2x \iff x(x+y-2) = 0 \iff x = 0 \ \text{または}\ x+y = 2$\\
+    \textbf{答：2直線 $x=0$ と $x+y=2$}（$x$ で割ると直線 $x=0$ が消えてしまう）
+  \end{subproblems}
+\end{answers}
+\end{document}
