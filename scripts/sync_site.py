@@ -236,7 +236,7 @@ def build_beta(beta: dict[str, Episode], videos: dict[str, str]) -> None:
         "難関大入試の典型テーマを 10〜15 分で解説しています。\n",
         '!!! info "はじめて見る人へ"\n'
         "    基礎から順番に学びたい人は、β版の内容を1から組み直した"
-        " [入門講座（案B）](../planb/index.md) がおすすめです。\n",
+        " [入門講座](../planb/index.md) がおすすめです。\n",
     ]
     placed: set[str] = set()
     phases = [*BETA_PHASES, ("その他", "", [i for i in beta if i not in {x for _, _, ids in BETA_PHASES for x in ids}])]
@@ -340,7 +340,7 @@ def build_review(beta: dict[str, Episode], planb: dict[str, Episode]) -> None:
         "各回の概要欄に載せている「今日の復習問題」を1ページに集めました。"
         "まず自分で解いてから、「ポイント・答え」を開いて確かめましょう。\n",
     ]
-    for label, eps, folder in [("入門講座（案B）", planb, "planb"), ("β版", beta, "beta")]:
+    for label, eps, folder in [("入門講座", planb, "planb"), ("β版", beta, "beta")]:
         eps = [e for e in eps.values() if e.problem]
         if not eps:
             continue
@@ -365,7 +365,7 @@ def build_prints(beta: dict[str, Episode], planb: dict[str, Episode]) -> None:
         "各回の復習問題を、印刷して書き込める PDF にしました。"
         "1ページ目が問題と解答スペース、最後のページが解答・ポイントです。\n",
     ]
-    for label, eps, folder in [("入門講座（案B）", planb, "planb"), ("β版", beta, "beta")]:
+    for label, eps, folder in [("入門講座", planb, "planb"), ("β版", beta, "beta")]:
         rows = [(e, pdf_link(e.id, "exercises")) for e in eps.values()]
         rows = [(e, l) for e, l in rows if l]
         if not rows:

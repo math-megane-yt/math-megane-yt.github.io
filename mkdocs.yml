@@ -33,7 +33,7 @@ theme:
 
 nav:
   - ホーム: index.md
-  - 入門講座（案B）:
+  - 入門講座:
       - planb/index.md
       - 講義リスト（全41回）: planb/roadmap.md
       - 公開済みの回: planb/episodes.md
