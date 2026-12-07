@@ -3,9 +3,7 @@
 
 # 【Phase 1 補講】重要同値変形まとめ｜代入原理・存在条件の消去・対称式
 
-![サムネイル](../assets/thumbs/phase1_supplement_thumb.png)
-
-!!! note "動画は近日公開予定です"
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/lIuoeUshWRQ" title="YouTube video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 ## この動画のテーマ
 

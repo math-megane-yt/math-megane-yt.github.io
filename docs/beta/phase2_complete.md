@@ -3,9 +3,7 @@
 
 # 【完全講義】写像と順像法・逆像法の OS｜「定義域 D」と「⋃ vs ∃」を1本で完全体系化
 
-![サムネイル](../assets/thumbs/phase2_complete_thumb.png)
-
-!!! note "動画は近日公開予定です"
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/swzB_nSUgRk" title="YouTube video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 ## この動画のテーマ
 

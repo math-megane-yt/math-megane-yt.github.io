@@ -3,9 +3,7 @@
 
 # 【ep04b】軌跡の「代入して文字消去」で除外点・変域を落として減点される罠｜存在条件の同値変形
 
-![サムネイル](../assets/thumbs/ep04b_thumb.png)
-
-!!! note "動画は近日公開予定です"
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/XeNoAvsdHc0" title="YouTube video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 ## この動画のテーマ
 

@@ -3,9 +3,7 @@
 
 # 【ep06b】2変数写像 (x＋y, xy) の像を「場合分けゼロ」で一撃する｜真の写像 f: D→ℝ² の逆像法
 
-![サムネイル](../assets/thumbs/ep06b_thumb.png)
-
-!!! note "動画は近日公開予定です"
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/IlALqM_lLcg" title="YouTube video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 ## この動画のテーマ
 

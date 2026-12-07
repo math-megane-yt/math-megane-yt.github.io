@@ -3,9 +3,7 @@
 
 # 【ep06d】置換で「t の変域」を落として最大・最小を誤答する理由｜写像の分解 f＝h∘g と像の引き継ぎ Im f＝h(Im g)
 
-![サムネイル](../assets/thumbs/ep06d_thumb.png)
-
-!!! note "動画は近日公開予定です"
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/4YMao5jwuOo" title="YouTube video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 ## この動画のテーマ
 

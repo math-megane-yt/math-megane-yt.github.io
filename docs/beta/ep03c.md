@@ -3,9 +3,7 @@
 
 # 【ep03c】サイコロ3回でわかる「ド・モルガンの法則」と「すべて同じではない」の罠
 
-![サムネイル](../assets/thumbs/ep03c_thumb.png)
-
-!!! note "動画は近日公開予定です"
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/RaTA1ptxScY" title="YouTube video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 ## この動画のテーマ
 

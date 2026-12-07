@@ -3,9 +3,7 @@
 
 # 【完全講義】論理と集合のOSインストール｜同値変形・論理式の読み方・無限集合族とド・モルガン（全34シーン）
 
-![サムネイル](../assets/thumbs/phase1_complete_thumb.png)
-
-!!! note "動画は近日公開予定です"
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/7pKIEQAg8UE" title="YouTube video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 ## 目次（チャプター）
 

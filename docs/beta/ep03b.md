@@ -3,9 +3,7 @@
 
 # 【ep03b】「少なくとも1つは1」を式にする最強ワザ｜積 = 0（∪）vs 平方和 = 0（∩）
 
-![サムネイル](../assets/thumbs/ep03b_thumb.png)
-
-!!! note "動画は近日公開予定です"
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/Nb7VyYd5jo4" title="YouTube video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 ## この動画のテーマ
 

@@ -3,9 +3,7 @@
 
 # 【ep01b】なぜ両辺の2乗で「同値」が崩れるのか？無理方程式 √(x+2)=x の検算がいらなくなる視点
 
-![サムネイル](../assets/thumbs/ep01b_thumb.png)
-
-!!! note "動画は近日公開予定です"
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/RGbQDNFAmEg" title="YouTube video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 ## この動画のテーマ
 

@@ -3,9 +3,7 @@
 
 # 【ep02b】「すべてのxにあるy」が一発でわかる！\|x-y\|≦a を数直線のゲームで解く∀・∃入門
 
-![サムネイル](../assets/thumbs/ep02b_thumb.png)
-
-!!! note "動画は近日公開予定です"
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/J1JB45d9ZnA" title="YouTube video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 ## この動画のテーマ
 

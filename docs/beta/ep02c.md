@@ -3,9 +3,7 @@
 
 # 【ep02c】値域の包含関係が直感でわかる！直線を回すだけで解ける「∀と∃」の入試頻出パターン
 
-![サムネイル](../assets/thumbs/ep02c_thumb.png)
-
-!!! note "動画は近日公開予定です"
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/qXLJ1US5NSo" title="YouTube video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 ## この動画のテーマ
 

@@ -3,9 +3,7 @@
 
 # 【ep06c】三角・指数・3次関数の「存在条件」で判別式が使えず手が止まる理由｜単位円 S¹ と増減表への逆像引き戻し
 
-![サムネイル](../assets/thumbs/ep06c_thumb.png)
-
-!!! note "動画は近日公開予定です"
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/hMPkbAQT2-U" title="YouTube video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 ## この動画のテーマ
 

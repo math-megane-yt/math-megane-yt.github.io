@@ -3,9 +3,7 @@
 
 # 【ep01c】なぜ文字で割ると大減点されるのか？同値変形が崩れる「集合の収縮」を図解で暴く
 
-![サムネイル](../assets/thumbs/ep01c_thumb.png)
-
-!!! note "動画は近日公開予定です"
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/m9XTvUabOLQ" title="YouTube video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 ## この動画のテーマ
 

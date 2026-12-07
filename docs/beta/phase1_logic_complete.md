@@ -3,9 +3,7 @@
 
 # 【論理式完全講義】「すべての・ある」の否定と範囲で減点される理由｜∀・∃・∃!の文法を1本で完全整理
 
-![サムネイル](../assets/thumbs/phase1_logic_complete_thumb.png)
-
-!!! note "動画は近日公開予定です"
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/EDYsIgzh2fI" title="YouTube video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 ## この動画のテーマ
 

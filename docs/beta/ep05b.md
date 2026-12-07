@@ -3,9 +3,7 @@
 
 # 【ep05b】2変数写像・線分の通過領域で「変域の切り替わり」を落とす理由｜定義域を可視化して対応を考える順像法
 
-![サムネイル](../assets/thumbs/ep05b_thumb.png)
-
-!!! note "動画は近日公開予定です"
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/rtUqzc-VlLQ" title="YouTube video" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 ## この動画のテーマ
 
