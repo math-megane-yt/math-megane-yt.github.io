@@ -1,0 +1,25 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#10}{$\sin$ と $\cos$ を1つにまとめる：合成と和積}
+
+\begin{problems}
+\item $\sqrt3\sin\theta-\cos\theta$ を $r\sin(\theta+\alpha)$（$r>0$，$-\pi<\alpha\le\pi$）の形に直せ。
+  \workspace[12em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 係数の点 $(\sqrt3,-1)$ を考える。原点からの距離は
+  \[
+  r=\sqrt{(\sqrt3)^2+(-1)^2}=2 .
+  \]
+  角 $\alpha$ は $\cos\alpha=\dfrac{\sqrt3}2$，$\sin\alpha=-\dfrac12$ の両方を満たす角で，点は第4象限（右下）にあるから，$-\pi<\alpha\le\pi$ の範囲で $\alpha=-\dfrac\pi6$。よって
+  \[
+  \sqrt3\sin\theta-\cos\theta=2\sin\Bigl(\theta-\frac\pi6\Bigr).
+  \]
+  （確かめ：加法定理で開くと $2\Bigl(\sin\theta\cdot\dfrac{\sqrt3}2-\cos\theta\cdot\dfrac12\Bigr)=\sqrt3\sin\theta-\cos\theta$。）
+
+  注意：$\tan\alpha=\dfrac{-1}{\sqrt3}$ だけで決めると，$\alpha=\dfrac{5\pi}6$ との区別がつかない。$\cos\alpha$ と $\sin\alpha$ の両方で決める。
+\end{answers}
+\end{document}

@@ -142,6 +142,15 @@ sin 3θ を sin θ で表せ。
 
 [この回のページへ](../planb/b09.md)　｜　[PDF版](../exercises/pdf/b09_review.pdf)
 
+### 【入門\#10】\$\\sin\$ と \$\\cos\$ を1つにまとめる：合成と和積
+
+√3 sinθ − cosθ を r sin(θ+α)（r＞0, −π＜α≦π）の形に直せ。
+
+??? tip "ポイント・答え"
+    合成：a sinθ+b cosθ は、係数の点 (a,b) を (r cosα, r sinα)（r=√(a²+b²)、α は cosα=a/r・sinα=b/r の両方で決める。tan だけでは向きが決まらない）と書き、加法定理を逆に読んで r sin(θ+α)。値の集合 {y \| ∃θ∈ℝ, y=a sinθ+b cosθ}=\[−r,r\]（sinθ+cosθ の最大値は 2 ではなく √2）。θ に範囲があれば θ+α の範囲を追う（例 sinθ+√3cosθ=2sin(θ+π/3)）。和積：cos(α+β)+cos(α−β)=2cosαcosβ で α+β=A∧α−β=B ⇔ α=(A+B)/2∧β=(A−B)/2 とおき cosA+cosB=2cos((A+B)/2)cos((A−B)/2)。和を積にすると =0 が「または」に分かれる（cos3θ+cosθ=0 ⇔ cos2θ=0 ∨ cosθ=0）。同様に cosA−cosB=−2sin((A+B)/2)sin((A−B)/2)、sinA+sinB=2sin((A+B)/2)cos((A−B)/2)。  
+
+[この回のページへ](../planb/b10.md)　｜　[PDF版](../exercises/pdf/b10_review.pdf)
+
 ## β版
 
 ### 【ep01】必要条件・十分条件は暗記するな。絶対値不等式が「集合の包含」だけで一発で見える理由

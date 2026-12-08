@@ -24,6 +24,7 @@
 | b07d | [真理集合：論理の記号を集合で読み直す（パート1のまとめ）](../planb/b07d.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b07d_review.pdf) |
 | b08 | [点と直線の距離を1から作る](../planb/b08.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b08_review.pdf) |
 | b09 | [加法定理から全部つくる：2倍角・3倍角・半角](../planb/b09.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b09_review.pdf) |
+| b10 | [\$\\sin\$ と \$\\cos\$ を1つにまとめる：合成と和積](../planb/b10.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b10_review.pdf) |
 
 ## β版
 
