@@ -21,6 +21,9 @@
 <a class="ep-card" href="../b08/"><img src="../../assets/thumbs/b08_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b08</span><br>点と直線の距離を1から作る</div></a>
 <a class="ep-card" href="../b09/"><img src="../../assets/thumbs/b09_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b09</span><br>加法定理から全部つくる：2倍角・3倍角・半角</div></a>
 <a class="ep-card" href="../b10/"><img src="../../assets/thumbs/b10_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b10</span><br>sin と cos を1つにまとめる：合成と和積</div></a>
+<a class="ep-card" href="../b11/"><img src="../../assets/thumbs/b11_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b11</span><br>円と楕円を「角度1つ」で表す</div></a>
+<a class="ep-card" href="../b12/"><img src="../../assets/thumbs/b12_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b12</span><br>関数は「入れたら1つ出てくる箱」</div></a>
+<a class="ep-card" href="../b12b/"><img src="../../assets/thumbs/b12b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b12b</span><br>1対1の対応：全単射・逆関数・定義域の制限</div></a>
 </div>
 
 全体の計画は [講義リスト](roadmap.md) を見てください。

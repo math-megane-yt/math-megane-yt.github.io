@@ -1,0 +1,31 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#12}{関数は「入れたら1つ出てくる箱」}
+
+\begin{problems}
+\item $f(x)=-x^2+4x$（定義域 $1\le x\le4$）の値域を求めよ。
+  \workspace[12em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 平方完成すると
+  \[
+  f(x)=-(x-2)^2+4 .
+  \]
+  グラフは $x=2$ を軸とする上に凸の放物線で，軸 $x=2$ は定義域 $1\le x\le4$ の中にある。
+
+  定義域の点を $x=1$ から $x=4$ まで動かして行き先を追う。
+  \begin{itemize}
+    \item $x$ が $1$ から $2$ へ進むと，$f(x)$ は $f(1)=3$ から $f(2)=4$ へ上がる。
+    \item $x$ が $2$ から $4$ へ進むと，$f(x)$ は $4$ から $f(4)=0$ へ下がる。
+  \end{itemize}
+  いちばん高い行き先は $x=2$ での $4$，いちばん低い行き先は $x=4$ での $0$。$f$ はこの間を途切れずに動くので，間の値もすべてとる。よって値域は
+  \[
+  0\le y\le 4 .
+  \]
+
+  注意：端の値 $f(1)=3$，$f(4)=0$ だけを見て $0\le y\le 3$ とすると，軸での値 $4$ を落とす。値域は，端ではなく定義域のすべての点の行き先を集めて求める。
+\end{answers}
+\end{document}

@@ -1,0 +1,33 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#12b}{1対1の対応：全単射・逆関数・定義域の制限}
+
+\begin{problems}
+\item $f(x)=x^2+4x$（定義域 $x\ge-2$）の逆関数を，定義域も含めて求めよ。
+  \workspace[14em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 平方完成すると
+  \[
+  f(x)=(x+2)^2-4 .
+  \]
+  グラフは $x=-2$ を軸とする放物線で，定義域 $x\ge-2$ は軸の右側だけだから，$x$ が増えると $f(x)$ も増え続ける。よって $f$ は単射（ちがう入力はちがう出力に行く）。また $f(-2)=-4$ から上がり続けて，$-4$ 以上のすべての値をとるので，値域は $y\ge-4$。受け皿を値域にとった $f:[-2,\infty)\to[-4,\infty)$ は全単射で，逆関数をもつ。
+
+  $x\ge-2$，$y\ge-4$ のもとで，
+  \[
+  y=x^2+4x \iff y+4=(x+2)^2 \iff x+2=\sqrt{y+4} \iff x=-2+\sqrt{y+4}.
+  \]
+  （2つ目の $\iff$ は，$x+2\ge0$ なので $0$ 以上の方の平方根をとれることによる。）
+
+  よって $f^{-1}(y)=-2+\sqrt{y+4}$。文字を $x$ にかえて，
+  \[
+  f^{-1}(x)=-2+\sqrt{x+4}\quad(x\ge-4).
+  \]
+  逆関数の定義域には，$f$ の値域 $x\ge-4$ をそのまま書く。
+
+  （確かめ：$f(0)=0$，$f^{-1}(0)=-2+\sqrt4=0$。$f(1)=5$，$f^{-1}(5)=-2+3=1$。）
+\end{answers}
+\end{document}

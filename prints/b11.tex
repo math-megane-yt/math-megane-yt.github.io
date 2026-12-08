@@ -1,0 +1,31 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#11}{円と楕円を「角度1つ」で表す}
+
+\begin{problems}
+\item 楕円 $\dfrac{x^2}9+\dfrac{y^2}4=1$ の点を $\theta$ を使って表せ。さらに，$0\le\theta<2\pi$ のとき，点 $\Bigl(-\dfrac32,\sqrt3\Bigr)$ に当たる $\theta$ を求めよ。
+  \workspace[14em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 楕円の式は
+  \[
+  \Bigl(\frac x3\Bigr)^2+\Bigl(\frac y2\Bigr)^2=1
+  \]
+  と書ける。$X=\dfrac x3$，$Y=\dfrac y2$ とおくと $X^2+Y^2=1$，つまり点 $(X,Y)$ は単位円の上の点だから，$X=\cos\theta$，$Y=\sin\theta$ と書ける。よって楕円の点は
+  \[
+  (x,y)=(3\cos\theta,\,2\sin\theta)
+  \]
+  と表せる（$\theta$ が実数全体を動くと楕円の点をはみ出さず，もれなく表し，$0\le\theta<2\pi$ に限ると重複なく表す）。
+
+  点 $\Bigl(-\dfrac32,\sqrt3\Bigr)$ について，まず楕円の上にあることを確かめる：$\dfrac{9/4}9+\dfrac34=\dfrac14+\dfrac34=1$。
+  \[
+  3\cos\theta=-\frac32 \iff \cos\theta=-\frac12,\qquad 2\sin\theta=\sqrt3 \iff \sin\theta=\frac{\sqrt3}2 .
+  \]
+  $0\le\theta<2\pi$ でこの両方を満たすのは $\theta=\dfrac{2\pi}3$ だけ。よって $\theta=\dfrac{2\pi}3$。
+
+  注意：$\sin\theta=\dfrac{\sqrt3}2$ だけなら $\theta=\dfrac\pi3$ も当たるが，そのとき $\cos\theta=\dfrac12$ で合わない。$\theta$ は $\cos$ と $\sin$ の両方で決める。また，$\theta$ は楕円の点を原点から見た角ではない（伸ばす前の単位円の角）。
+\end{answers}
+\end{document}

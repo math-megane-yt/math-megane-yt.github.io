@@ -25,6 +25,9 @@
 | b08 | [点と直線の距離を1から作る](../planb/b08.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b08_review.pdf) |
 | b09 | [加法定理から全部つくる：2倍角・3倍角・半角](../planb/b09.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b09_review.pdf) |
 | b10 | [sin と cos を1つにまとめる：合成と和積](../planb/b10.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b10_review.pdf) |
+| b11 | [円と楕円を「角度1つ」で表す](../planb/b11.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b11_review.pdf) |
+| b12 | [関数は「入れたら1つ出てくる箱」](../planb/b12.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b12_review.pdf) |
+| b12b | [1対1の対応：全単射・逆関数・定義域の制限](../planb/b12b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b12b_review.pdf) |
 
 ## β版
 
