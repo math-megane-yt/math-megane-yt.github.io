@@ -1,0 +1,21 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#06}{「少なくとも1つ」をひっくり返す超入門}
+
+\begin{problems}
+\item サイコロを2回投げる。少なくとも1回は偶数の目が出る確率を求めよ。
+  \workspace[10em]
+\item 「すべての整数 $n$ で $n^2 \ge n$」の否定を、言葉で書け。
+  \workspace[8em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 否定「2回とも奇数」を考える。2回とも奇数の確率は $\left(\dfrac12\right)^2=\dfrac14$。\\
+  よって求める確率は $1-\dfrac14=\dfrac34$。
+\item 「$n^2 < n$ となる整数 $n$ がある」。\\
+  「すべて」は「ある」に、$\ge$ は $<$ に変わる（記号では $\neg(\forall n,\ n^2\ge n) \iff \exists n,\ n^2<n$）。\\
+  （参考：整数では $n^2\ge n$ がいつも成り立つので、もとの文が真、否定は偽。）
+\end{answers}
+\end{document}

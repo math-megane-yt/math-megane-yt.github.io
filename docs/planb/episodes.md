@@ -7,11 +7,19 @@
 <a class="ep-card" href="../b00/"><img src="../../assets/thumbs/b00_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b00</span><br>教科書から難関大へ｜「暗記ゼロの高校数学」講座ガイダンス（全体像・前提知識・進め方）</div></a>
 <a class="ep-card" href="../b01/"><img src="../../assets/thumbs/b01_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b01</span><br>必要条件・十分条件が覚えられない人へ｜円の大きさだけで1から丁寧に</div></a>
 <a class="ep-card" href="../b02/"><img src="../../assets/thumbs/b02_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b02</span><br>なぜ「2乗したら検算」が必要なのか｜答えが増える理由を円の図で1から</div></a>
-<a class="ep-card" href="../b02b/"><img src="../../assets/channel_banner.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b02b</span><br>「かつ」と「または」を円の重なりで読む｜積が0・2乗の和が0の書きかえまで1から</div></a>
-<a class="ep-card" href="../b03/"><img src="../../assets/channel_banner.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b03</span><br>「文字で割ってはいけない」の正体｜割ると答えの円が狭くなる理由を1から</div></a>
-<a class="ep-card" href="../b03b/"><img src="../../assets/channel_banner.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b03b</span><br>式変形を「⇔」でつなぐ｜条件を持ち運ぶ同値変形を1から</div></a>
-<a class="ep-card" href="../b04/"><img src="../../assets/channel_banner.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b04</span><br>「すべての」と「ある」を数字の実験だけで理解する</div></a>
-<a class="ep-card" href="../b05/"><img src="../../assets/channel_banner.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b05</span><br>「すべて」と「ある」が2つ重なる文は順番が命</div></a>
+<a class="ep-card" href="../b02b/"><img src="../../assets/thumbs/b02b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b02b</span><br>「かつ」と「または」を円の重なりで読む｜積が0・2乗の和が0の書きかえまで1から</div></a>
+<a class="ep-card" href="../b03/"><img src="../../assets/thumbs/b03_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b03</span><br>「文字で割ってはいけない」の正体｜割ると答えの円が狭くなる理由を1から</div></a>
+<a class="ep-card" href="../b03b/"><img src="../../assets/thumbs/b03b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b03b</span><br>式変形を「⇔」でつなぐ｜条件を持ち運ぶ同値変形を1から</div></a>
+<a class="ep-card" href="../b04/"><img src="../../assets/thumbs/b04_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b04</span><br>「すべての」と「ある」を数字の実験だけで理解する</div></a>
+<a class="ep-card" href="../b05/"><img src="../../assets/thumbs/b05_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b05</span><br>「すべて」と「ある」が2つ重なる文は順番が命</div></a>
+<a class="ep-card" href="../b06/"><img src="../../assets/thumbs/b06_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b06</span><br>「少なくとも1つ」をひっくり返す超入門</div></a>
+<a class="ep-card" href="../b06b/"><img src="../../assets/thumbs/b06b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b06b</span><br>対偶と背理法：「ならば」を裏側から示す</div></a>
+<a class="ep-card" href="../b07/"><img src="../../assets/thumbs/b07_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b07</span><br>集合を条件で書く：$\{x\mid\text{条件}\}$ と「最小値の示し方」</div></a>
+<a class="ep-card" href="../b07b/"><img src="../../assets/thumbs/b07b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b07b</span><br>「ある $a$ で」は合わせた部分、「すべての $a$ で」は共通部分：$\bigcup$ と $\bigcap$ を「ある・すべて」で定義する</div></a>
+<a class="ep-card" href="../b07c/"><img src="../../assets/thumbs/b07c_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b07c</span><br>文字が区間を動くときの $\bigcup$：端の点は入るか</div></a>
+<a class="ep-card" href="../b07d/"><img src="../../assets/thumbs/b07d_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b07d</span><br>真理集合：論理の記号を集合で読み直す（パート1のまとめ）</div></a>
+<a class="ep-card" href="../b08/"><img src="../../assets/thumbs/b08_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b08</span><br>点と直線の距離を1から作る</div></a>
+<a class="ep-card" href="../b09/"><img src="../../assets/channel_banner.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b09</span><br>加法定理から全部つくる：2倍角・3倍角・半角</div></a>
 </div>
 
 全体の計画は [講義リスト](roadmap.md) を見てください。

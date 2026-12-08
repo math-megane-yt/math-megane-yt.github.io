@@ -1,0 +1,21 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#07b}{「ある $a$ で」は合わせた部分、「すべての $a$ で」は共通部分}
+
+\begin{problems}
+\item $n=1,2,3,\dots$ に対して $E_n=\{x\in\mathbb{R}\mid -n<x<n\}$ とする。$\bigcup_{n=1}^{\infty}E_n$ と $\bigcap_{n=1}^{\infty}E_n$ を求めよ。
+  \workspace[18em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 定義は $x\in\bigcup_{n}E_n\iff\exists n,\ x\in E_n$、$x\in\bigcap_{n}E_n\iff\forall n,\ x\in E_n$。
+  \begin{itemize}
+  \item $\bigcup$：どんな実数 $x$ でも、$|x|$ より大きい番号 $n$ をとれば $-n<x<n$ なので $x\in E_n$。よって $\bigcup_{n=1}^{\infty}E_n=\mathbb{R}$。
+  \item $\bigcap$：$n=1$ のときから $-1<x<1$ が必要。逆に $-1<x<1$ なら、どの $n$ でも $-n\le-1<x<1\le n$ なので $x\in E_n$。\\
+  よって $\bigcap_{n=1}^{\infty}E_n=\{x\mid -1<x<1\}$。
+  \end{itemize}
+  （全部に入る条件は、一番きびしい番号 $n=1$ で決まる。）
+\end{answers}
+\end{document}

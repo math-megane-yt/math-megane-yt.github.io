@@ -1,0 +1,23 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#07c}{文字が区間を動くときの $\bigcup$：端の点は入るか}
+
+\begin{problems}
+\item $\displaystyle\bigcup_{n=1}^{\infty}\Bigl[\frac1n,\ 2-\frac1n\Bigr]$ を区間の記号で表せ。
+  \workspace[18em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $x$ が入る $\iff$ ある $n$ で $\dfrac1n\le x\le2-\dfrac1n$。
+  \begin{itemize}
+  \item $0<x<2$ のとき：$\dfrac1n\le x$ かつ $\dfrac1n\le 2-x$ となる大きい $n$ をとれば入る。
+  \item $x=0$：$\dfrac1n\le0$ となる $n$ はないので入らない。
+  \item $x=2$：どの $n$ でも $2-\dfrac1n<2$ なので入らない。
+  \item $x<0$ や $x>2$ は、どの区間にも入らない。
+  \end{itemize}
+  よって $\displaystyle\bigcup_{n=1}^{\infty}\Bigl[\frac1n,\ 2-\frac1n\Bigr]=(0,2)$。\\
+  （1本ずつは閉区間でも、端を実現する番号がないので、合わせると開区間になる。）
+\end{answers}
+\end{document}

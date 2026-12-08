@@ -1,0 +1,27 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#09}{加法定理から全部つくる：2倍角・3倍角・半角}
+
+\begin{problems}
+\item $\sin3\theta$ を $\sin\theta$ で表せ。
+  \workspace[18em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $3\theta=2\theta+\theta$ と分けて、$\sin$ の加法定理を使う。
+  \[
+  \sin3\theta=\sin2\theta\cos\theta+\cos2\theta\sin\theta
+  \]
+  \begin{itemize}
+  \item 前半：$\sin2\theta\cos\theta=2\sin\theta\cos^2\theta=2\sin\theta(1-\sin^2\theta)$。
+  \item 後半：$\sin\theta$ だけで表したいので $\cos2\theta=1-2\sin^2\theta$ を使い、$\cos2\theta\sin\theta=(1-2\sin^2\theta)\sin\theta$。
+  \end{itemize}
+  足して
+  \[
+  \sin3\theta=2\sin\theta-2\sin^3\theta+\sin\theta-2\sin^3\theta=3\sin\theta-4\sin^3\theta .
+  \]
+  （検算：$\theta=\dfrac\pi6$ のとき、左辺 $\sin\dfrac\pi2=1$、右辺 $\dfrac32-4\cdot\dfrac18=1$ で一致する。）
+\end{answers}
+\end{document}

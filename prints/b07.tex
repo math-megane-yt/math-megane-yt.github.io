@@ -1,0 +1,24 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#07}{集合を条件で書く：$\{x\mid \text{条件}\}$ と「最小値の示し方」}
+
+\begin{problems}
+\item すべての実数 $x$ で $x^2+6x+k\ge0$ が成り立つような実数 $k$ の最小値を、「実現」と「押さえる」の2段で求めよ。
+  \workspace[18em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $S=\{k\in\mathbb{R}\mid \forall x\in\mathbb{R},\ x^2+6x+k\ge0\}$ とおく。
+  \begin{align*}
+  x^2+6x+k\ge0\ (\forall x\in\mathbb{R})
+  &\iff (x+3)^2+k-9\ge0\ (\forall x\in\mathbb{R})\\
+  &\iff k-9\ge0 \quad (\because\ x=-3 \text{ で } (x+3)^2 \text{ は最小値 } 0)\\
+  &\iff k\ge9
+  \end{align*}
+  実現：$k=9$ のとき $(x+3)^2\ge0$ なので成り立つ。よって $9\in S$。\\
+  押さえる：$k<9$ なら $x=-3$ で $k-9<0$ となり反例がある。よって $S$ のどの要素も $9$ 以上。\\
+  以上より $\min S=9$。
+\end{answers}
+\end{document}

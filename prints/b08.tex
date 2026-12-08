@@ -1,0 +1,22 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#08}{点と直線の距離を1から作る}
+
+\begin{problems}
+\item 円 $(x-1)^2+(y-2)^2=4$ と直線 $3x+4y+k=0$ が接するような実数 $k$ を求めよ。
+  \workspace[18em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 円の中心は $(1,2)$、半径は $2$。中心と直線の距離を $d$ とすると
+  \[ d=\frac{|3\cdot1+4\cdot2+k|}{\sqrt{3^2+4^2}}=\frac{|k+11|}{5}. \]
+  円と直線が接する $\iff d=2$ だから
+  \begin{align*}
+  \text{接する} &\iff \frac{|k+11|}{5}=2 \iff |k+11|=10\\
+  &\iff k+11=\pm10 \iff k=-1,\ -21.
+  \end{align*}
+  （接する $\iff$ 距離＝半径 は、垂線の足 $H$ について $HQ^2=r^2-d^2$ となる $Q$ がちょうど1つ、つまり $d=r$ から。）
+\end{answers}
+\end{document}

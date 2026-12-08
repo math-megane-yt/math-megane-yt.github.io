@@ -1,0 +1,24 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#07d}{真理集合：論理の記号を集合で読み直す（パート1のまとめ）}
+
+\begin{problems}
+\item ある実数 $x$ で $x^2+2x+k\le0$ が成り立つような $k$ の範囲を、真理集合を用いて求めよ。
+  \workspace[18em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $P=\{x\in\mathbb{R}\mid x^2+2x+k\le0\}$ とおくと、「ある実数 $x$ で成り立つ」$\iff P\ne\emptyset$。
+  \[
+  x^2+2x+k\le0 \iff (x+1)^2\le1-k
+  \]
+  \begin{itemize}
+  \item $1-k\ge0$ のとき：$x=-1$ で左辺は $0$ となり、$0\le1-k$ なので満たす。よって $P\ne\emptyset$。
+  \item $1-k<0$ のとき：$(x+1)^2\ge0>1-k$ なので、どの $x$ も満たさない。よって $P=\emptyset$。
+  \end{itemize}
+  したがって $P\ne\emptyset \iff 1-k\ge0 \iff k\le1$。答えは $k\le1$。\\
+  （等号が付いているので $k=1$ も入る。$k=1$ のとき真理集合は $P=\{-1\}$。）
+\end{answers}
+\end{document}

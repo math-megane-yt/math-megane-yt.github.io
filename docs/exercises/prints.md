@@ -16,6 +16,14 @@
 | b03b | [式変形を「⇔」でつなぐ｜条件を持ち運ぶ同値変形を1から](../planb/b03b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b03b_review.pdf) |
 | b04 | [「すべての」と「ある」を数字の実験だけで理解する](../planb/b04.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b04_review.pdf) |
 | b05 | [「すべて」と「ある」が2つ重なる文は順番が命](../planb/b05.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b05_review.pdf) |
+| b06 | [「少なくとも1つ」をひっくり返す超入門](../planb/b06.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b06_review.pdf) |
+| b06b | [対偶と背理法：「ならば」を裏側から示す](../planb/b06b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b06b_review.pdf) |
+| b07 | [集合を条件で書く：\$\\{x\\mid\\text{条件}\\}\$ と「最小値の示し方」](../planb/b07.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b07_review.pdf) |
+| b07b | [「ある \$a\$ で」は合わせた部分、「すべての \$a\$ で」は共通部分：\$\\bigcup\$ と \$\\bigcap\$ を「ある・すべて」で定義する](../planb/b07b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b07b_review.pdf) |
+| b07c | [文字が区間を動くときの \$\\bigcup\$：端の点は入るか](../planb/b07c.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b07c_review.pdf) |
+| b07d | [真理集合：論理の記号を集合で読み直す（パート1のまとめ）](../planb/b07d.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b07d_review.pdf) |
+| b08 | [点と直線の距離を1から作る](../planb/b08.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b08_review.pdf) |
+| b09 | [加法定理から全部つくる：2倍角・3倍角・半角](../planb/b09.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b09_review.pdf) |
 
 ## β版
 
