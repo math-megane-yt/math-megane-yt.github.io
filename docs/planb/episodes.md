@@ -14,13 +14,13 @@
 <a class="ep-card" href="../b05/"><img src="../../assets/thumbs/b05_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b05</span><br>「すべて」と「ある」が2つ重なる文は順番が命</div></a>
 <a class="ep-card" href="../b06/"><img src="../../assets/thumbs/b06_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b06</span><br>「少なくとも1つ」をひっくり返す超入門</div></a>
 <a class="ep-card" href="../b06b/"><img src="../../assets/thumbs/b06b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b06b</span><br>対偶と背理法：「ならば」を裏側から示す</div></a>
-<a class="ep-card" href="../b07/"><img src="../../assets/thumbs/b07_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b07</span><br>集合を条件で書く：$\{x\mid\text{条件}\}$ と「最小値の示し方」</div></a>
-<a class="ep-card" href="../b07b/"><img src="../../assets/thumbs/b07b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b07b</span><br>「ある $a$ で」は合わせた部分、「すべての $a$ で」は共通部分：$\bigcup$ と $\bigcap$ を「ある・すべて」で定義する</div></a>
-<a class="ep-card" href="../b07c/"><img src="../../assets/thumbs/b07c_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b07c</span><br>文字が区間を動くときの $\bigcup$：端の点は入るか</div></a>
+<a class="ep-card" href="../b07/"><img src="../../assets/thumbs/b07_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b07</span><br>集合を条件で書く：{x | 条件} と「最小値の示し方」</div></a>
+<a class="ep-card" href="../b07b/"><img src="../../assets/thumbs/b07b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b07b</span><br>「ある a で」は合わせた部分、「すべての a で」は共通部分：⋃ と ⋂ を「ある・すべて」で定義する</div></a>
+<a class="ep-card" href="../b07c/"><img src="../../assets/thumbs/b07c_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b07c</span><br>文字が区間を動くときの ⋃：端の点は入るか</div></a>
 <a class="ep-card" href="../b07d/"><img src="../../assets/thumbs/b07d_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b07d</span><br>真理集合：論理の記号を集合で読み直す（パート1のまとめ）</div></a>
 <a class="ep-card" href="../b08/"><img src="../../assets/thumbs/b08_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b08</span><br>点と直線の距離を1から作る</div></a>
 <a class="ep-card" href="../b09/"><img src="../../assets/thumbs/b09_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b09</span><br>加法定理から全部つくる：2倍角・3倍角・半角</div></a>
-<a class="ep-card" href="../b10/"><img src="../../assets/thumbs/b10_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b10</span><br>$\sin$ と $\cos$ を1つにまとめる：合成と和積</div></a>
+<a class="ep-card" href="../b10/"><img src="../../assets/thumbs/b10_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b10</span><br>sin と cos を1つにまとめる：合成と和積</div></a>
 </div>
 
 全体の計画は [講義リスト](roadmap.md) を見てください。
