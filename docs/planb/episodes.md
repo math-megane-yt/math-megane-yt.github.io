@@ -18,6 +18,8 @@
 <a class="ep-card" href="../b07b/"><img src="../../assets/thumbs/b07b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b07b</span><br>「ある a で」は合わせた部分、「すべての a で」は共通部分：⋃ と ⋂ を「ある・すべて」で定義する</div></a>
 <a class="ep-card" href="../b07c/"><img src="../../assets/thumbs/b07c_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b07c</span><br>文字が区間を動くときの ⋃：端の点は入るか</div></a>
 <a class="ep-card" href="../b07d/"><img src="../../assets/thumbs/b07d_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b07d</span><br>真理集合：論理の記号を集合で読み直す（パート1のまとめ）</div></a>
+<a class="ep-card" href="../b07e/"><img src="../../assets/thumbs/b07e_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b07e</span><br>文字が連続に動くときの和集合・共通部分：動く直線が通る場所</div></a>
+<a class="ep-card" href="../b07f/"><img src="../../assets/thumbs/b07f_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b07f</span><br>パート1総まとめ：集合と論理の完全解答演習</div></a>
 <a class="ep-card" href="../b08/"><img src="../../assets/thumbs/b08_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b08</span><br>点と直線の距離を1から作る</div></a>
 <a class="ep-card" href="../b09/"><img src="../../assets/thumbs/b09_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b09</span><br>加法定理から全部つくる：2倍角・3倍角・半角</div></a>
 <a class="ep-card" href="../b10/"><img src="../../assets/thumbs/b10_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b10</span><br>sin と cos を1つにまとめる：合成と和積</div></a>

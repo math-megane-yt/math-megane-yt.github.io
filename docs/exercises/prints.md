@@ -22,6 +22,8 @@
 | b07b | [「ある a で」は合わせた部分、「すべての a で」は共通部分：⋃ と ⋂ を「ある・すべて」で定義する](../planb/b07b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b07b_review.pdf) |
 | b07c | [文字が区間を動くときの ⋃：端の点は入るか](../planb/b07c.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b07c_review.pdf) |
 | b07d | [真理集合：論理の記号を集合で読み直す（パート1のまとめ）](../planb/b07d.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b07d_review.pdf) |
+| b07e | [文字が連続に動くときの和集合・共通部分：動く直線が通る場所](../planb/b07e.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b07e_review.pdf) |
+| b07f | [パート1総まとめ：集合と論理の完全解答演習](../planb/b07f.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b07f_review.pdf) |
 | b08 | [点と直線の距離を1から作る](../planb/b08.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b08_review.pdf) |
 | b09 | [加法定理から全部つくる：2倍角・3倍角・半角](../planb/b09.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b09_review.pdf) |
 | b10 | [sin と cos を1つにまとめる：合成と和積](../planb/b10.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b10_review.pdf) |

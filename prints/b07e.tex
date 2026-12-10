@@ -1,0 +1,29 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#07e}{文字が連続に動くときの和集合・共通部分：動く直線が通る場所}
+
+\begin{problems}
+\item $t\in\mathbb{R}$ に対して、直線 $\ell(t)=\{(x,y)\mid y=tx+t^2\}$ を考える。和集合 $\displaystyle\bigcup_{t\in\mathbb{R}}\ell(t)$ を求め、座標平面に図示せよ。
+  \workspace[18em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 点 $(a,b)$ を止めて、$t$ の条件として読む。
+  \begin{align*}
+  (a,b)\in\bigcup_{t\in\mathbb{R}}\ell(t)
+  &\iff \exists t\in\mathbb{R},\ b=ta+t^2\\
+  &\iff \exists t\in\mathbb{R},\ \Bigl(t+\frac a2\Bigr)^2=b+\frac{a^2}4\\
+  &\iff b+\frac{a^2}4\ge0
+  \end{align*}
+  最後の $\iff$ の理由：
+  \begin{itemize}
+  \item $\Rightarrow$：$\bigl(t+\frac a2\bigr)^2\ge0$ だから、$b+\frac{a^2}4\ge0$。
+  \item $\Leftarrow$：$t=-\dfrac a2+\sqrt{b+\dfrac{a^2}4}$ をとれば、等式が成り立つ。
+  \end{itemize}
+  よって $\displaystyle\bigcup_{t\in\mathbb{R}}\ell(t)=\Bigl\{(x,y)\ \Big|\ y\ge-\frac{x^2}4\Bigr\}$。\\
+  図示すると、放物線 $y=-\dfrac{x^2}4$ とその上側（境界の放物線を含む）。\\
+  （境界の点 $\bigl(a,-\frac{a^2}4\bigr)$ は $t=-\frac a2$ のときに通るので、境界も入る。）
+\end{answers}
+\end{document}

@@ -1,0 +1,29 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#07f}{パート1総まとめ：集合と論理の完全解答演習}
+
+\begin{problems}
+\item $0\le t\le1$ を満たすある $t$ に対して $x^2-tx-2>0$ が成り立つような、実数 $x$ の集合を求めよ。\\
+  （参考：講義の演習6では、$\forall t\in[0,1],\ x^2-tx-2\le0$ となる $x$ の集合が $[-1,\sqrt2]$ であることを示した。）
+  \workspace[18em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $D(t)=\{x\in\mathbb{R}\mid x^2-tx-2\le0\}$、$E=\bigcap_{t\in[0,1]}D(t)$ とおく。演習6より $E=[-1,\sqrt2]$。
+  \begin{align*}
+  \exists t\in[0,1],\ x^2-tx-2>0
+  &\iff \neg\bigl(\forall t\in[0,1],\ x^2-tx-2\le0\bigr)\\
+  &\iff \neg\,(x\in E)\\
+  &\iff x\in\overline{E}
+  \end{align*}
+  1行目は「すべて」の否定が「ある」になること（入門\#06）、2行目は $\bigcap$ の定義（入門\#07b・\#07e）、3行目は否定と補集合の対応（入門\#07d）。\\
+  よって求める集合は
+  \[
+  \overline{E}=\{x\in\mathbb{R}\mid x<-1\ \lor\ x>\sqrt2\}.
+  \]
+  （確かめ：$x=-1$ では $t=0$ で $-1<0$、$t=1$ で $0$ となり、どの $t\in[0,1]$ でも $x^2-tx-2=t-1\le0$ なので入らない。端は含まない。）\\
+  参考：$\{x\mid x^2-tx-2>0\}$ は $D(t)$ の補集合なので、この結果は $\bigcup_{t}\overline{D(t)}=\overline{\bigcap_{t}D(t)}$（ド・モルガン）とも読める。
+\end{answers}
+\end{document}
