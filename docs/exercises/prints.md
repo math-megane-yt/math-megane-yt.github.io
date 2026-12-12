@@ -30,6 +30,8 @@
 | b11 | [円と楕円を「角度1つ」で表す](../planb/b11.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b11_review.pdf) |
 | b12 | [関数は「入れたら1つ出てくる箱」](../planb/b12.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b12_review.pdf) |
 | b12b | [1対1の対応：全単射・逆関数・定義域の制限](../planb/b12b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b12b_review.pdf) |
+| b13 | [値域を求める＝各点がどこへ行くかを追う](../planb/b13.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b13_review.pdf) |
+| b14 | [置き換えたら「変域」を必ず持っていく](../planb/b14.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b14_review.pdf) |
 
 ## β版
 

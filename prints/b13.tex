@@ -1,0 +1,34 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#13}{値域を求める＝各点がどこへ行くかを追う}
+
+\begin{problems}
+\item $f(x)=x^2-4x+3$（定義域 $0\le x\le3$）の像 $\mathrm{Im}\,f$ を求め，最小値と最大値を答えよ。
+  \workspace[14em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 平方完成すると
+  \[
+  f(x)=(x-2)^2-1 .
+  \]
+  グラフは $x=2$ を軸とする放物線なので，$f$ は $[0,2]$ で減少し，$[2,3]$ で増加する。増減が変わる $x=2$ で定義域を分けると，
+  \begin{align*}
+  \mathrm{Im}\,f&=\{f(x)\mid x\in[0,2]\}\cup\{f(x)\mid x\in[2,3]\}\\
+  &=[f(2),f(0)]\cup[f(2),f(3)]\qquad(\because\ \text{左は連続で減少，右は連続で増加})\\
+  &=[-1,3]\cup[-1,0]\\
+  &=[-1,3].
+  \end{align*}
+  （2行目：連続で減少する部分の像は $[f(\text{右端}),f(\text{左端})]$，連続で増加する部分の像は $[f(\text{左端}),f(\text{右端})]$。）
+
+  よって
+  \[
+  \min\mathrm{Im}\,f=-1,\qquad \max\mathrm{Im}\,f=3.
+  \]
+  これを関数の言葉に書き換えて，$f$ の最小値は $-1$（$x=2$ のとき），最大値は $3$（$x=0$ のとき）。
+
+  （注意：端だけを代入すると $f(0)=3$，$f(3)=0$ から $0\le y\le3$ と答えてしまう。途中の $x=2$ で $f(2)=-1$ まで下がることを見落とさない。）
+\end{answers}
+\end{document}

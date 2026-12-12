@@ -26,6 +26,8 @@
 <a class="ep-card" href="../b11/"><img src="../../assets/thumbs/b11_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b11</span><br>円と楕円を「角度1つ」で表す</div></a>
 <a class="ep-card" href="../b12/"><img src="../../assets/thumbs/b12_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b12</span><br>関数は「入れたら1つ出てくる箱」</div></a>
 <a class="ep-card" href="../b12b/"><img src="../../assets/thumbs/b12b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b12b</span><br>1対1の対応：全単射・逆関数・定義域の制限</div></a>
+<a class="ep-card" href="../b13/"><img src="../../assets/thumbs/b13_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b13</span><br>値域を求める＝各点がどこへ行くかを追う</div></a>
+<a class="ep-card" href="../b14/"><img src="../../assets/thumbs/b14_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b14</span><br>置き換えたら「変域」を必ず持っていく</div></a>
 </div>
 
 全体の計画は [講義リスト](roadmap.md) を見てください。
