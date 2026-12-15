@@ -1,0 +1,32 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#16}{区間の中の解を「判別式・軸・端の値」で書く}
+
+\begin{problems}
+\item $x$ の2次方程式 $x^2-2ax+4a-3=0$ が，区間 $[1,4]$ に異なる2つの解をもつような $a$ の範囲を求めよ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $f(x)=x^2-2ax+4a-3$ とおき，「$[1,4]$ に異なる2つの解をもつ」を $(\mathrm P)$ とする。$x^2$ の係数が $1$ なので，
+  \[
+  (\mathrm P)\iff D>0\ \land\ 1<\text{軸}<4\ \land\ f(1)\ge0\ \land\ f(4)\ge0 .
+  \]
+  各条件を $a$ で書く。
+  \begin{align*}
+  \tfrac D4=a^2-4a+3=(a-1)(a-3)>0&\iff a<1\lor a>3,\\
+  \text{軸}\ x=a\ \text{より}\ 1<a<4,\qquad
+  f(1)=2a-2\ge0&\iff a\ge1,\\
+  f(4)=13-4a\ge0&\iff a\le\tfrac{13}4 .
+  \end{align*}
+  したがって
+  \[
+  (\mathrm P)\iff(a<1\lor a>3)\ \land\ 1<a<4\ \land\ a\ge1\ \land\ a\le\tfrac{13}4\iff 3<a\le\tfrac{13}4 .
+  \]
+  検算：$a=\frac{13}4$ のとき解は $2.5$ と $4$ で，どちらも $[1,4]$ に入る。$a=3$ のときは重解 $x=3$ なので除く。
+
+  （注意：軸の条件を忘れると，端の値がそろっていても谷が区間の外にあるものが混ざる。また等号は，異なる2つの解のときは $D$ と軸には入れず，端の値には入れる。）
+\end{answers}
+\end{document}

@@ -28,6 +28,9 @@
 <a class="ep-card" href="../b12b/"><img src="../../assets/thumbs/b12b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b12b</span><br>1対1の対応：全単射・逆関数・定義域の制限</div></a>
 <a class="ep-card" href="../b13/"><img src="../../assets/thumbs/b13_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b13</span><br>値域を求める＝各点がどこへ行くかを追う</div></a>
 <a class="ep-card" href="../b14/"><img src="../../assets/thumbs/b14_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b14</span><br>置き換えたら「変域」を必ず持っていく</div></a>
+<a class="ep-card" href="../b15/"><img src="../../assets/thumbs/b15_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b15</span><br>「解が存在する条件」で値域を求める</div></a>
+<a class="ep-card" href="../b16/"><img src="../../assets/thumbs/b16_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b16</span><br>2次方程式の解の配置を1から</div></a>
+<a class="ep-card" href="../b17/"><img src="../../assets/thumbs/b17_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b17</span><br>2つの文字を「和と積」に置き換える</div></a>
 </div>
 
 全体の計画は [講義リスト](roadmap.md) を見てください。

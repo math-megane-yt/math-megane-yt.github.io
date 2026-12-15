@@ -1,0 +1,35 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#15}{「解が存在する条件」で値域を求める}
+
+\begin{problems}
+\item $f(x)=\dfrac{x}{x^2+x+1}$ の値域 $\mathrm{Im}\,f$ を求め，最大値と最小値を答えよ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 分母 $x^2+x+1=\left(x+\frac12\right)^2+\frac34>0$ なので，分母を払ってよい。値 $y$ について
+  \begin{align*}
+  y\in\mathrm{Im}\,f&\iff\exists x\in\mathbb{R},\ y=\frac{x}{x^2+x+1}\\
+  &\iff\exists x\in\mathbb{R},\ yx^2+(y-1)x+y=0\qquad(\because\ \text{分母}\ne0).
+  \end{align*}
+
+  \textbf{$y=0$ のとき。}$-x=0$ より $x=0$ があるので，$y=0\in\mathrm{Im}\,f$。
+
+  \textbf{$y\ne0$ のとき。}2次方程式なので，実数解がある $\iff D\ge0$。
+  \[
+  D=(y-1)^2-4y^2=-(y+1)(3y-1)\ge0\iff-1\le y\le\frac13 .
+  \]
+  $y=0$ もこの範囲に入るので，$\mathrm{Im}\,f=\left[-1,\frac13\right]$。
+
+  よって $\max\mathrm{Im}\,f=\frac13$，$\min\mathrm{Im}\,f=-1$。これは
+  $\max\mathrm{Im}\,f=\frac13\iff(\forall x\in\mathbb{R},\ f(x)\le\frac13)\land(\exists x\in\mathbb{R},\ f(x)=\frac13)$（最小値も同じ形）ということである。
+  とる $x$ を求める：$y=\frac13$ のとき $x^2-2x+1=0$ より $x=1$，$y=-1$ のとき $x^2+2x+1=0$ より $x=-1$。
+
+  したがって，$f$ の最大値は $\frac13$（$x=1$ のとき），最小値は $-1$（$x=-1$ のとき）。
+
+  （注意：$y$ の係数が $0$ になる場合を調べずに判別式だけを使うと，値域に入らない値が混ざることがある。例：$f(x)=\frac{2x^2+1}{x^2+1}$ では $(y-2)x^2+(y-1)=0$ の判別式だけだと $1\le y\le2$ と出るが，$y=2$ は $0\cdot x^2+1=0$ で解がないので $\mathrm{Im}\,f=[1,2)$。また $x$ に範囲があるときは，解がその範囲に入るかまで確かめる。）
+\end{answers}
+\end{document}

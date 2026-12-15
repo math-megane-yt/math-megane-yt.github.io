@@ -32,6 +32,9 @@
 | b12b | [1対1の対応：全単射・逆関数・定義域の制限](../planb/b12b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b12b_review.pdf) |
 | b13 | [値域を求める＝各点がどこへ行くかを追う](../planb/b13.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b13_review.pdf) |
 | b14 | [置き換えたら「変域」を必ず持っていく](../planb/b14.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b14_review.pdf) |
+| b15 | [「解が存在する条件」で値域を求める](../planb/b15.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b15_review.pdf) |
+| b16 | [2次方程式の解の配置を1から](../planb/b16.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b16_review.pdf) |
+| b17 | [2つの文字を「和と積」に置き換える](../planb/b17.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b17_review.pdf) |
 
 ## β版
 

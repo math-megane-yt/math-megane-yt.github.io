@@ -1,0 +1,29 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#17}{2つの文字を「和と積」に置き換える}
+
+\begin{problems}
+\item 実数 $x,y$ が $x^2+y^2\le4$ を満たすとき，$(x+y,\ xy)$ が動く範囲を $uv$ 平面に図示せよ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $F:\mathbb{R}^2\to\mathbb{R}^2,\ (x,y)\mapsto(x+y,\ xy)$ とし，$u=x+y,\ v=xy$ とおく。$x^2+y^2=u^2-2v$ に注意する。
+  \begin{align*}
+  (u,v)\in\mathrm{Im}\text{（条件つき）}
+  &\iff\exists(x,y)\in\mathbb{R}^2,\ x+y=u\ \land\ xy=v\ \land\ x^2+y^2\le4\\
+  &\iff u^2-2v\le4\ \land\ \exists(x,y)\in\mathbb{R}^2,\ x+y=u\ \land\ xy=v\\
+  &\iff u^2-2v\le4\ \land\ u^2-4v\ge0 .
+  \end{align*}
+  最後は，$t^2-ut+v=0$ が実数解 $x,y$ をもつ $\iff D=u^2-4v\ge0$ による
+  （$\Rightarrow$：$u^2-4v=(x-y)^2\ge0$，$\Leftarrow$：$t=\frac{u\pm\sqrt{u^2-4v}}2$ を $x,y$ とおく）。
+
+  よって求める範囲は，2つの放物線 $v=\frac{u^2}4$ と $v=\frac{u^2-4}2$ にはさまれた部分（境界を含む）で，交点は $u^2=8$，すなわち $u=\pm2\sqrt2$。
+
+  検算：$x=y=\sqrt2$ のとき $(u,v)=(2\sqrt2,\ 2)$ で，ちょうど交点。
+
+  （注意：$u^2-2v\le4$ だけで答えると，$(0,3)$ のように実数 $x,y$ がない点が混ざる。$D\ge0$ は等号を含める（$x=y$ もよい）。）
+\end{answers}
+\end{document}
