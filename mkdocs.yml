@@ -46,6 +46,7 @@ nav:
       - 演習プリント:
           - 必要条件・十分条件と同値変形: exercises/ex01_equivalence.md
   - このチャンネルについて: about.md
+  - プライバシーポリシー: privacy.md
 
 markdown_extensions:
   - admonition
