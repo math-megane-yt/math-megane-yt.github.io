@@ -30,11 +30,14 @@
 | b11 | [円と楕円を「角度1つ」で表す](../planb/b11.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b11_review.pdf) |
 | b12 | [関数は「入れたら1つ出てくる箱」](../planb/b12.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b12_review.pdf) |
 | b12b | [1対1の対応：全単射・逆関数・定義域の制限](../planb/b12b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b12b_review.pdf) |
-| b13 | [値域を求める＝各点がどこへ行くかを追う](../planb/b13.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b13_review.pdf) |
+| b13 | [順像法：値域を求める＝各点がどこへ行くかを追う](../planb/b13.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b13_review.pdf) |
 | b14 | [置き換えたら「変域」を必ず持っていく](../planb/b14.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b14_review.pdf) |
-| b15 | [「解が存在する条件」で値域を求める](../planb/b15.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b15_review.pdf) |
+| b15 | [逆像法：「解が存在する条件」で値域を求める](../planb/b15.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b15_review.pdf) |
 | b16 | [2次方程式の解の配置を1から](../planb/b16.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b16_review.pdf) |
-| b17 | [2つの文字を「和と積」に置き換える](../planb/b17.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b17_review.pdf) |
+| b17 | [逆像法で「和と積」に置き換える：実数条件まで](../planb/b17.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b17_review.pdf) |
+| b18 | [順像法と逆像法で解く、動く直線の通過領域](../planb/b18.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b18_review.pdf) |
+| b19 | [順像法か逆像法か：「各点を追う」と「解の存在を問う」の使い分けと同値性](../planb/b19.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b19_review.pdf) |
+| b19b | [パート3総まとめ：写像と値域の完全解答演習（2026-12-16 追加）](../planb/b19b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b19b_review.pdf) |
 
 ## β版
 

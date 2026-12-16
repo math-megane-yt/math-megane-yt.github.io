@@ -1,0 +1,24 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#19b}{パート3総まとめ：写像と値域の完全解答演習}
+
+\begin{problems}
+\item $f:\mathbb{R}\to\mathbb{R},\ x\mapsto\dfrac{2x}{x^2+1}$ の像 $\mathrm{Im}\,f$ を，逆像法で求めよ。
+  \workspace[10em]
+\item $g:\left[0,\dfrac\pi2\right]\to\mathbb{R},\ \theta\mapsto3\sin\theta+4\cos\theta$ の像 $\mathrm{Im}\,g$ を求めよ。
+  \workspace[10em]
+\item $t$ が $[-1,1]$ を動くとき，直線 $\ell_t:\ y=tx+t^2$ が通る点全体 $\displaystyle\bigcup_{t\in[-1,1]}\ell_t$ を図示せよ。
+  \workspace[12em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $x^2+1>0$ なので，$y\in\mathrm{Im}\,f\iff\exists x\in\mathbb{R},\ yx^2-2x+y=0$。$y=0$ のとき $x=0$ が解。$y\ne0$ のとき 2次方程式なので $\iff\frac D4=1-y^2\ge0\iff-1\le y\le1$。よって $\mathrm{Im}\,f=[-1,1]$。（検算：$y=\pm1$ は $x=\pm1$ でとる。）
+\item $3^2+4^2=25$ なので $3\sin\theta+4\cos\theta=5\left(\frac35\sin\theta+\frac45\cos\theta\right)$。$\cos\alpha=\frac35,\ \sin\alpha=\frac45\ \left(0<\alpha<\frac\pi2\right)$ を満たす角 $\alpha$ をとると $g(\theta)=5\sin(\theta+\alpha)$。$\theta+\alpha\in\left[\alpha,\frac\pi2+\alpha\right]$ は $\frac\pi2$ を含み，最大 $5$（$\theta=\frac\pi2-\alpha$）。最小は端で，$g(0)=4,\ g\left(\frac\pi2\right)=3$ の小さい方。連続なので $\mathrm{Im}\,g=[3,5]$。
+\item $g(t):=t^2+Xt-Y$ とおく。$(X,Y)\in\bigcup_{t\in[-1,1]}\ell_t\iff\exists t\in[-1,1],\ g(t)=0$
+  $\iff g(-1)g(1)\le0$ または $\left(X^2+4Y\ge0\ \land\ -1\le-\frac X2\le1\ \land\ g(-1)\ge0\ \land\ g(1)\ge0\right)$（入門\#16）。$g(\mp1)=1\pm X-Y$ を代入して，
+  $(1-X-Y)(1+X-Y)\le0$，または $|X|\le2\ \land\ -\frac{X^2}4\le Y\le1-|X|$。
+  上の端は $y=1+|x|$，下の端は $|x|\le2$ で放物線 $y=-\frac{x^2}4$，$|x|\ge2$ で直線 $y=1-|x|$（境界を含む）。
+\end{answers}
+\end{document}

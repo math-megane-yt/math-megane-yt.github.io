@@ -1,0 +1,30 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#19}{順像法か逆像法か：使い分けと同値性}
+
+\begin{problems}
+\item 実数 $x,y$ が $x^2+y^2=8$ を満たすとき，$x+y$ のとりうる値の範囲を，順像法（各点を追う）と逆像法（解の存在を問う）の2通りで求めよ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $C=\{(x,y)\in\mathbb{R}^2\mid x^2+y^2=8\}$，$\varphi:C\to\mathbb{R},\ (x,y)\mapsto x+y$ とおき，$\mathrm{Im}\,\varphi$ を求める。
+
+  \emph{順像法}：$\psi:[0,2\pi)\to C,\ \theta\mapsto(2\sqrt2\cos\theta,\ 2\sqrt2\sin\theta)$ は全射（円の点はすべて表せる）なので $\mathrm{Im}\,\varphi=\mathrm{Im}(\varphi\circ\psi)$。$\varphi(\psi(\theta))=4\sin\left(\theta+\frac\pi4\right)$ で，$\theta+\frac\pi4$ は長さ $2\pi$ の区間を動くので $\mathrm{Im}\,\varphi=[-4,4]$。
+
+  \emph{逆像法}：
+  \begin{align*}
+  s\in\mathrm{Im}\,\varphi
+  &\iff\exists(x,y)\in\mathbb{R}^2,\ x+y=s\ \land\ x^2+y^2=8\\
+  &\iff\exists(x,y)\in\mathbb{R}^2,\ x+y=s\ \land\ xy=\frac{s^2-8}2\\
+  &\iff s^2-2(s^2-8)\ge0\iff-4\le s\le4 .
+  \end{align*}
+  2行目は $x^2+y^2=(x+y)^2-2xy$，3行目は $t^2-st+\frac{s^2-8}2=0$ が実数解をもつ条件（入門\#17）による。
+
+  どちらも $-4\le x+y\le4$。順像法は $(2,2)$ で最大・$(-2,-2)$ で最小になることも分かる。逆像法は全射の確認がいらない。
+
+  （注意：$\theta$ を $[0,\pi]$ だけにすると $\psi$ は全射でなく，$-4$ を取りこぼす。）
+\end{answers}
+\end{document}

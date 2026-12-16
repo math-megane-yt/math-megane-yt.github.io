@@ -1,0 +1,29 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#18}{順像法と逆像法で解く，動く直線の通過領域}
+
+\begin{problems}
+\item $t$ が実数全体を動くとき，直線 $\ell_t:\ y=tx+t^2$ が通る点全体の集合 $\displaystyle\bigcup_{t\in\mathbb{R}}\ell_t$ を図示せよ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 点 $(X,Y)$ について
+  \begin{align*}
+  (X,Y)\in\bigcup_{t\in\mathbb{R}}\ell_t
+  &\iff\exists t\in\mathbb{R},\ (X,Y)\in\ell_t\\
+  &\iff\exists t\in\mathbb{R},\ t^2+Xt-Y=0\\
+  &\iff D=X^2+4Y\ge0\\
+  &\iff Y\ge-\frac{X^2}4 .
+  \end{align*}
+  3行目は，$t$ の2次方程式が実数の解をもつ $\iff D\ge0$ による。
+
+  よって求める領域は，放物線 $y=-\frac{x^2}4$ とその上側（境界を含む）。境界上の点 $(X,-\frac{X^2}4)$ は，$t=-\frac X2$ の直線が接して通る。
+
+  \emph{別解（1文字固定）}：$X$ を固定し，$h_X(t):=tX+t^2=\left(t+\frac X2\right)^2-\frac{X^2}4$ とおくと $\mathrm{Im}\,h_X=\left[-\frac{X^2}4,\infty\right)$。$(X,Y)\in\bigcup_t\ell_t\iff Y\in\mathrm{Im}\,h_X$ なので同じ答え。
+
+  （注意：$t$ に範囲があるとき（例：$0\le t\le1$）は，$\exists t\in[0,1]$ の範囲を落とさず，解の配置（入門\#16）を使う。境界は放物線から，端の $t$ の直線に切り替わる。）
+\end{answers}
+\end{document}

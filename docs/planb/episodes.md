@@ -26,11 +26,14 @@
 <a class="ep-card" href="../b11/"><img src="../../assets/thumbs/b11_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b11</span><br>円と楕円を「角度1つ」で表す</div></a>
 <a class="ep-card" href="../b12/"><img src="../../assets/thumbs/b12_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b12</span><br>関数は「入れたら1つ出てくる箱」</div></a>
 <a class="ep-card" href="../b12b/"><img src="../../assets/thumbs/b12b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b12b</span><br>1対1の対応：全単射・逆関数・定義域の制限</div></a>
-<a class="ep-card" href="../b13/"><img src="../../assets/thumbs/b13_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b13</span><br>値域を求める＝各点がどこへ行くかを追う</div></a>
+<a class="ep-card" href="../b13/"><img src="../../assets/thumbs/b13_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b13</span><br>順像法：値域を求める＝各点がどこへ行くかを追う</div></a>
 <a class="ep-card" href="../b14/"><img src="../../assets/thumbs/b14_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b14</span><br>置き換えたら「変域」を必ず持っていく</div></a>
-<a class="ep-card" href="../b15/"><img src="../../assets/thumbs/b15_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b15</span><br>「解が存在する条件」で値域を求める</div></a>
+<a class="ep-card" href="../b15/"><img src="../../assets/thumbs/b15_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b15</span><br>逆像法：「解が存在する条件」で値域を求める</div></a>
 <a class="ep-card" href="../b16/"><img src="../../assets/thumbs/b16_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b16</span><br>2次方程式の解の配置を1から</div></a>
-<a class="ep-card" href="../b17/"><img src="../../assets/thumbs/b17_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b17</span><br>2つの文字を「和と積」に置き換える</div></a>
+<a class="ep-card" href="../b17/"><img src="../../assets/thumbs/b17_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b17</span><br>逆像法で「和と積」に置き換える：実数条件まで</div></a>
+<a class="ep-card" href="../b18/"><img src="../../assets/thumbs/b18_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b18</span><br>順像法と逆像法で解く、動く直線の通過領域</div></a>
+<a class="ep-card" href="../b19/"><img src="../../assets/thumbs/b19_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b19</span><br>順像法か逆像法か：「各点を追う」と「解の存在を問う」の使い分けと同値性</div></a>
+<a class="ep-card" href="../b19b/"><img src="../../assets/thumbs/b19b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b19b</span><br>パート3総まとめ：写像と値域の完全解答演習（2026-12-16 追加）</div></a>
 </div>
 
 全体の計画は [講義リスト](roadmap.md) を見てください。
