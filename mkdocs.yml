@@ -45,6 +45,8 @@ nav:
       - 復習プリント（PDF）: exercises/prints.md
       - 演習プリント:
           - 必要条件・十分条件と同値変形: exercises/ex01_equivalence.md
+  - 書籍・テキスト:
+      - book/index.md
   - このチャンネルについて: about.md
   - プライバシーポリシー: privacy.md
 
@@ -86,3 +88,4 @@ extra_css:
 not_in_nav: |
   /beta/*.md
   /planb/b*.md
+  /book/vol1/*.md
