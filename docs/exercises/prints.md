@@ -38,6 +38,7 @@
 | b18 | [順像法と逆像法で解く、動く直線の通過領域](../planb/b18.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b18_review.pdf) |
 | b19 | [順像法か逆像法か：「各点を追う」と「解の存在を問う」の使い分けと同値性](../planb/b19.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b19_review.pdf) |
 | b19b | [パート3総まとめ：写像と値域の完全解答演習（2026-12-16 追加）](../planb/b19b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b19b_review.pdf) |
+| b19c | [∀の論証練習会：証明の1行目は「任意にとる」](../planb/b19c.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b19c_review.pdf) |
 
 ## β版
 

@@ -1,0 +1,26 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#19c}{∀の論証練習会：証明の1行目は「任意にとる」}
+
+\begin{problems}
+\item $\forall a\in\mathbb{R},\ \exists x\in\mathbb{R},\ x^2+ax-1=0$ を示せ。
+  \workspace[10em]
+\item $a_n=\dfrac{2n+1}{n}$（$n\in\mathbb{N}$）とする。$a_n\to2$，すなわち
+  \[\forall\varepsilon>0,\ \exists N\in\mathbb{N},\ \forall n\in\mathbb{N},\ (n\ge N\Rightarrow|a_n-2|<\varepsilon)\]
+  を示せ。ただし $\mathbb{N}=\{1,2,3,\dots\}$ とする。
+  \workspace[14em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $a\in\mathbb{R}$ を任意にとる。$x$ の2次方程式 $x^2+ax-1=0$ の判別式は $D=a^2+4>0$ なので，実数の解 $x$ が存在する。$a$ は任意なので，$\forall a\in\mathbb{R},\ \exists x\in\mathbb{R},\ x^2+ax-1=0$ が成り立つ。
+
+  （$x$ を式で書かなくても，判別式で存在を保証できる。書くなら $x=\frac{-a+\sqrt{a^2+4}}2$ とおけばよい。）
+\item $\varepsilon>0$ を任意にとる。$\frac1\varepsilon<N$ となる $N\in\mathbb{N}$ を1つとる（自然数はいくらでも大きくとれる）。$n\ge N$ をみたす $n\in\mathbb{N}$ を任意にとると
+  \[|a_n-2|=\left|\frac{2n+1}n-2\right|=\frac1n\le\frac1N<\varepsilon .\]
+  $n$ は任意なので $\forall n\in\mathbb{N},\ (n\ge N\Rightarrow|a_n-2|<\varepsilon)$。$\varepsilon$ も任意なので $a_n\to2$。
+
+  （1行目「$\varepsilon>0$ を任意にとる」→ 2行目「$N$ を1つとる」→ 3行目「$n$ を任意にとる」と，文の $\forall\exists\forall$ の順に書く。）
+\end{answers}
+\end{document}
