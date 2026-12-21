@@ -39,6 +39,8 @@
 | b19 | [順像法か逆像法か：「各点を追う」と「解の存在を問う」の使い分けと同値性](../planb/b19.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b19_review.pdf) |
 | b19b | [パート3総まとめ：写像と値域の完全解答演習（2026-12-16 追加）](../planb/b19b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b19b_review.pdf) |
 | b19c | [∀の論証練習会：証明の1行目は「任意にとる」](../planb/b19c.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b19c_review.pdf) |
+| b20 | [内積は「影の長さ」：正射影ベクトル](../planb/b20.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b20_review.pdf) |
+| b21 | [コーシー・シュワルツの不等式：内積は大きさの積を超えない](../planb/b21.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b21_review.pdf) |
 
 ## β版
 

@@ -35,6 +35,8 @@
 <a class="ep-card" href="../b19/"><img src="../../assets/thumbs/b19_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b19</span><br>順像法か逆像法か：「各点を追う」と「解の存在を問う」の使い分けと同値性</div></a>
 <a class="ep-card" href="../b19b/"><img src="../../assets/thumbs/b19b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b19b</span><br>パート3総まとめ：写像と値域の完全解答演習（2026-12-16 追加）</div></a>
 <a class="ep-card" href="../b19c/"><img src="../../assets/thumbs/b19c_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b19c</span><br>∀の論証練習会：証明の1行目は「任意にとる」</div></a>
+<a class="ep-card" href="../b20/"><img src="../../assets/thumbs/b20_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b20</span><br>内積は「影の長さ」：正射影ベクトル</div></a>
+<a class="ep-card" href="../b21/"><img src="../../assets/thumbs/b21_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b21</span><br>コーシー・シュワルツの不等式：内積は大きさの積を超えない</div></a>
 </div>
 
 全体の計画は [講義リスト](roadmap.md) を見てください。
