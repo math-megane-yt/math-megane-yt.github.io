@@ -1,0 +1,21 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#21}{コーシー・シュワルツの不等式：内積は大きさの積を超えない}
+
+\begin{problems}
+\item $x\ge0,\ y\ge0,\ x+y=10$ のとき，$3\sqrt{x}+\sqrt{y}$ の最大値を求めよ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $\vec a=(3,1)$，$\vec b=(\sqrt{x},\sqrt{y})$ とおく。$|\vec b|^2=x+y=10$ なので，コーシー・シュワルツの不等式より
+  \[3\sqrt{x}+\sqrt{y}=\vec a\cdot\vec b\le|\vec a||\vec b|=\sqrt{10}\times\sqrt{10}=10 .\]
+  等号は $\vec b$ が $\vec a$ と同じ向きのとき，すなわち $\sqrt{x}=3\sqrt{y}\iff x=9y$ のときである。$x+y=10$ と合わせて $x=9,\ y=1$。このとき $3\sqrt{9}+\sqrt{1}=10$ で，実際に値をとる。
+
+  よって最大値は $10$（$x=9,\ y=1$ のとき）。
+
+  （「押さえる（$\le10$）」だけで終わらず，「等号が成り立つ点がある」ことまで示すのが答案の型。）
+\end{answers}
+\end{document}
