@@ -37,6 +37,9 @@
 <a class="ep-card" href="../b19c/"><img src="../../assets/thumbs/b19c_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b19c</span><br>∀の論証練習会：証明の1行目は「任意にとる」</div></a>
 <a class="ep-card" href="../b20/"><img src="../../assets/thumbs/b20_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b20</span><br>内積は「影の長さ」：正射影ベクトル</div></a>
 <a class="ep-card" href="../b21/"><img src="../../assets/thumbs/b21_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b21</span><br>コーシー・シュワルツの不等式：内積は大きさの積を超えない</div></a>
+<a class="ep-card" href="../b22/"><img src="../../assets/thumbs/b22_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b22</span><br>微分で増減を調べる：3次関数と分数関数</div></a>
+<a class="ep-card" href="../b23/"><img src="../../assets/thumbs/b23_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b23</span><br>ベクトルの終点はどこまで動く？</div></a>
+<a class="ep-card" href="../b24/"><img src="../../assets/thumbs/b24_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b24</span><br>空間の座標：球面・平面・法線ベクトル</div></a>
 </div>
 
 全体の計画は [講義リスト](roadmap.md) を見てください。

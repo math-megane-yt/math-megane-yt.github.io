@@ -1,0 +1,29 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#23}{ベクトルの終点はどこまで動く？}
+
+\begin{problems}
+\item $\vec a,\ \vec b$ は1次独立で，$\overrightarrow{\mathrm{OA}}=\vec a,\ \overrightarrow{\mathrm{OB}}=\vec b$ とする。$s\ge0,\ t\ge0,\ s+t\le2,\ s\le1$ のとき，$\overrightarrow{\mathrm{OP}}=s\vec a+t\vec b$ をみたす点 $\mathrm{P}$ の存在範囲を求めよ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $f:\mathbb{R}^2\to\mathbb{R}^2$，$f(s,t)=s\vec a+t\vec b$ とおく。$\vec a,\ \vec b$ は1次独立なので，$(s,t)$ は点 $\mathrm{P}$ に対してただ1通りに決まる（斜交座標）。
+
+  $D=\{(s,t)\mid s\ge0,\ t\ge0,\ s+t\le2,\ s\le1\}$ とおくと，求める範囲は $f(D)$ である。
+
+  $D$ は $st$ 平面で，頂点 $(0,0),\ (1,0),\ (1,1),\ (0,2)$ の四角形の周および内部である。ここで $(1,1)$ は直線 $s=1$ と直線 $s+t=2$ の交点。
+
+  頂点の行き先は
+  \[ f(0,0)=\vec 0,\quad f(1,0)=\vec a,\quad f(1,1)=\vec a+\vec b,\quad f(0,2)=2\vec b \]
+  直線は直線に，線分は線分に移るので，$\overrightarrow{\mathrm{OC}}=\vec a+\vec b,\ \overrightarrow{\mathrm{OB'}}=2\vec b$ となる点 $\mathrm{C},\ \mathrm{B'}$ をとると，$\mathrm{P}$ の存在範囲は
+
+  \begin{center}
+  四角形 $\mathrm{OACB'}$ の周および内部
+  \end{center}
+
+  （$\le$ の条件なので辺も含む。1次独立なので4点がつぶれることはない。）
+\end{answers}
+\end{document}

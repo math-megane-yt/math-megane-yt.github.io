@@ -41,6 +41,9 @@
 | b19c | [∀の論証練習会：証明の1行目は「任意にとる」](../planb/b19c.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b19c_review.pdf) |
 | b20 | [内積は「影の長さ」：正射影ベクトル](../planb/b20.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b20_review.pdf) |
 | b21 | [コーシー・シュワルツの不等式：内積は大きさの積を超えない](../planb/b21.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b21_review.pdf) |
+| b22 | [微分で増減を調べる：3次関数と分数関数](../planb/b22.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b22_review.pdf) |
+| b23 | [ベクトルの終点はどこまで動く？](../planb/b23.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b23_review.pdf) |
+| b24 | [空間の座標：球面・平面・法線ベクトル](../planb/b24.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b24_review.pdf) |
 
 ## β版
 

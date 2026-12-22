@@ -1,0 +1,27 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#24}{空間の座標：球面・平面・法線ベクトル}
+
+\begin{problems}
+\item 3点 $\mathrm{A}(2,0,0),\ \mathrm{B}(0,3,0),\ \mathrm{C}(0,0,6)$ を通る平面の方程式と，その法線ベクトルを1つ求めよ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $\overrightarrow{\mathrm{AB}}=(-2,3,0),\ \overrightarrow{\mathrm{AC}}=(-2,0,6)$。A，B，C は一直線上にない。
+
+  法線ベクトルを $\vec n=(a,b,c)$ とおくと，$\vec n\cdot\overrightarrow{\mathrm{AB}}=0$ かつ $\vec n\cdot\overrightarrow{\mathrm{AC}}=0$ より
+  \[ -2a+3b=0,\qquad -2a+6c=0 \]
+  よって $b=\dfrac{2a}{3},\ c=\dfrac{a}{3}$。$a=3$ とすると $\vec n=(3,2,1)$（$\vec n\ne\vec 0$）。
+
+  平面は点 $\mathrm{A}(2,0,0)$ を通り，法線ベクトルが $(3,2,1)$ なので
+  \[ 3(x-2)+2y+z=0\iff 3x+2y+z=6 \]
+  検算：B$(0,3,0)$ を代入すると $6$，C$(0,0,6)$ を代入しても $6$。
+
+  答：平面の方程式 $3x+2y+z=6$，法線ベクトルの1つは $(3,2,1)$。
+
+  （法線ベクトルは $0$ でない実数倍の違いは同じ平面を表す。$(6,4,2)$ などでもよい。）
+\end{answers}
+\end{document}
