@@ -18,6 +18,7 @@
 | b05 | [「すべて」と「ある」が2つ重なる文は順番が命](../planb/b05.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b05_review.pdf) |
 | b06 | [「少なくとも1つ」をひっくり返す超入門](../planb/b06.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b06_review.pdf) |
 | b06b | [対偶と背理法：「ならば」を裏側から示す](../planb/b06b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b06b_review.pdf) |
+| b06c | [「ならば」の否定は「P かつ Q でない」：反例と背理法の正体](../planb/b06c.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b06c_review.pdf) |
 | b07 | [集合を条件で書く：{x \| 条件} と「最小値の示し方」](../planb/b07.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b07_review.pdf) |
 | b07b | [「ある a で」は合わせた部分、「すべての a で」は共通部分：⋃ と ⋂ を「ある・すべて」で定義する](../planb/b07b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b07b_review.pdf) |
 | b07c | [文字が区間を動くときの ⋃：端の点は入るか](../planb/b07c.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b07c_review.pdf) |
@@ -44,6 +45,7 @@
 | b22 | [微分で増減を調べる：3次関数と分数関数](../planb/b22.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b22_review.pdf) |
 | b23 | [ベクトルの終点はどこまで動く？](../planb/b23.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b23_review.pdf) |
 | b24 | [空間の座標：球面・平面・法線ベクトル](../planb/b24.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b24_review.pdf) |
+| b24b | [正射影の面積は \\lvertcosθ\\rvert 倍：法線ベクトルで面積を測る](../planb/b24b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b24b_review.pdf) |
 
 ## β版
 

@@ -14,6 +14,7 @@
 <a class="ep-card" href="../b05/"><img src="../../assets/thumbs/b05_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b05</span><br>「すべて」と「ある」が2つ重なる文は順番が命</div></a>
 <a class="ep-card" href="../b06/"><img src="../../assets/thumbs/b06_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b06</span><br>「少なくとも1つ」をひっくり返す超入門</div></a>
 <a class="ep-card" href="../b06b/"><img src="../../assets/thumbs/b06b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b06b</span><br>対偶と背理法：「ならば」を裏側から示す</div></a>
+<a class="ep-card" href="../b06c/"><img src="../../assets/thumbs/b06c_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b06c</span><br>「ならば」の否定は「P かつ Q でない」：反例と背理法の正体</div></a>
 <a class="ep-card" href="../b07/"><img src="../../assets/thumbs/b07_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b07</span><br>集合を条件で書く：{x | 条件} と「最小値の示し方」</div></a>
 <a class="ep-card" href="../b07b/"><img src="../../assets/thumbs/b07b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b07b</span><br>「ある a で」は合わせた部分、「すべての a で」は共通部分：⋃ と ⋂ を「ある・すべて」で定義する</div></a>
 <a class="ep-card" href="../b07c/"><img src="../../assets/thumbs/b07c_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b07c</span><br>文字が区間を動くときの ⋃：端の点は入るか</div></a>
@@ -40,6 +41,7 @@
 <a class="ep-card" href="../b22/"><img src="../../assets/thumbs/b22_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b22</span><br>微分で増減を調べる：3次関数と分数関数</div></a>
 <a class="ep-card" href="../b23/"><img src="../../assets/thumbs/b23_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b23</span><br>ベクトルの終点はどこまで動く？</div></a>
 <a class="ep-card" href="../b24/"><img src="../../assets/thumbs/b24_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b24</span><br>空間の座標：球面・平面・法線ベクトル</div></a>
+<a class="ep-card" href="../b24b/"><img src="../../assets/thumbs/b24b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b24b</span><br>正射影の面積は \lvertcosθ\rvert 倍：法線ベクトルで面積を測る</div></a>
 </div>
 
 全体の計画は [講義リスト](roadmap.md) を見てください。
