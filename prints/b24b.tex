@@ -1,0 +1,26 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#24b}{影の面積を，法線ベクトルの内積で書く}
+
+\begin{problems}
+\item 3点 $\mathrm{A}(2,0,0),\ \mathrm{B}(0,3,0),\ \mathrm{C}(0,0,6)$ を頂点とする三角形 ABC の面積 $S$ を，$xy$ 平面への正射影を使って求めよ。ただし，平面 ABC の方程式は $3x+2y+z=6$ である。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item A，B は $xy$ 平面上の点で動かない。C の正射影は $\mathrm{O}(0,0,0)$ である。よって三角形 ABC の $xy$ 平面への正射影は三角形 OAB で，その面積は
+  \[ S'=\dfrac12\cdot2\cdot3=3 \]
+
+  平面 ABC の法線ベクトルは $\vec{n_1}=(3,2,1)$（$|\vec{n_1}|=\sqrt{14}$），$xy$ 平面の法線ベクトルは $\vec{n_2}=(0,0,1)$ である。$\vec{n_1}\cdot\vec{n_2}=1$ より
+  \[ |\cos\theta|=\dfrac{|\vec{n_1}\cdot\vec{n_2}|}{|\vec{n_1}||\vec{n_2}|}=\dfrac{1}{\sqrt{14}}\ (\ne0) \]
+
+  $S'=S\,|\cos\theta|$ より $3=S\times\dfrac{1}{\sqrt{14}}$。よって $S=3\sqrt{14}$。
+
+  検算：$\overrightarrow{\mathrm{AB}}=(-2,3,0),\ \overrightarrow{\mathrm{AC}}=(-2,0,6)$ より $|\overrightarrow{\mathrm{AB}}|^2=13,\ |\overrightarrow{\mathrm{AC}}|^2=40,\ \overrightarrow{\mathrm{AB}}\cdot\overrightarrow{\mathrm{AC}}=4$。
+  $S=\dfrac12\sqrt{13\cdot40-4^2}=\dfrac12\sqrt{504}=3\sqrt{14}$。
+
+  答：$S=3\sqrt{14}$。
+\end{answers}
+\end{document}

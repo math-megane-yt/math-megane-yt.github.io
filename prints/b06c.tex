@@ -1,0 +1,22 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#06c}{「ならば」の否定は「$P$ かつ $Q$ でない」：反例と背理法の正体}
+
+\begin{problems}
+\item 「すべての実数 $x$ で、$x<3$ ならば $x^2<9$」の否定を作り、もとの文が偽であることを示せ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 覚え方は「$x<3$ なのに $x^2<9$ じゃない」。\\
+  「すべての」を「ある」に変え、「ならば」の前の $x<3$ は残し、後ろの $x^2<9$ だけを否定して「かつ」でつなぐ。
+  \[
+    \exists x\in\mathbb{R},\ (x<3\ \land\ x^2\ge 9)
+  \]
+  ($x^2<9$ の否定は、$9$ も入れて $x^2\ge 9$。)\\
+  $x=-4$ とすると、$-4<3$ かつ $(-4)^2=16\ge 9$ なので、否定は真である。\\
+  したがって、もとの文は偽である（反例は $x=-4$。$x=-3$ でもよい）。
+\end{answers}
+\end{document}
