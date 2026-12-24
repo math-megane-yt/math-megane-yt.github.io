@@ -152,8 +152,22 @@ def youtube_id(url: str) -> str | None:
 # ---------------------------------------------------------------- 書き出し
 
 
+_TEX_PLAIN = (("\\Rightarrow", "⇒"), ("\\iff", "⇔"), ("\\forall", "∀"), ("\\exists", "∃"), ("\\land", "∧"),
+              ("\\lor", "∨"), ("\\neg", "¬"), ("\\lvert", "|"), ("\\rvert", "|"), ("\\ne", "≠"), ("\\le", "≦"),
+              ("\\ge", "≧"), ("\\cap", "∩"), ("\\cup", "∪"), ("\\subset", "⊂"), ("\\in", "∈"), ("\\theta", "θ"),
+              ("\\ ", " "), ("\\,", " "))
+
+
+def plain_tex(s: str) -> str:
+    """概要欄由来の文に LaTeX が生で混ざっているとき、読める記号に直す（2026-12-24：#06c で \\Rightarrow が出たため）。"""
+    for a, b in _TEX_PLAIN:
+        s = s.replace(a, b)
+    return re.sub(r" {2,}", " ", s).strip()
+
+
 def md_escape(s: str) -> str:
     """プレーンテキストを Markdown として安全に表示する（* _ $ などが記法と誤認されないように）。"""
+    s = plain_tex(s)
     return re.sub(r"([\\`*_\[\]$#|])", r"\\\1", s)
 
 

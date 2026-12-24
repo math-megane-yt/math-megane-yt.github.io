@@ -45,7 +45,7 @@
 | b22 | [微分で増減を調べる：3次関数と分数関数](../planb/b22.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b22_review.pdf) |
 | b23 | [ベクトルの終点はどこまで動く？](../planb/b23.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b23_review.pdf) |
 | b24 | [空間の座標：球面・平面・法線ベクトル](../planb/b24.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b24_review.pdf) |
-| b24b | [正射影の面積は \\lvertcosθ\\rvert 倍：法線ベクトルで面積を測る](../planb/b24b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b24b_review.pdf) |
+| b24b | [正射影の面積は \|cosθ\| 倍：法線ベクトルで面積を測る](../planb/b24b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b24b_review.pdf) |
 
 ## β版
 
