@@ -1,0 +1,34 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#27b}{断面で切って，通過領域の体積を求める}
+
+\begin{problems}
+\item 3点 $(1,0,0),\ (1,1,0),\ (1,0,1)$ を頂点とする三角形の板 $T$ を，$z$ 軸のまわりに1回転させる。$T$ が通る立体 $K$ の体積を求めよ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $T$ は平面 $x=1$ の上にあり
+  \[ T=\{(1,y,z)\mid y\ge0\ \text{かつ}\ z\ge0\ \text{かつ}\ y+z\le1\} \]
+
+  \textbf{① 切る}　$0\le z\le1$ をみたす $z$ を固定する（ほかの $z$ では断面はない）。$T$ の切り口 $T_z$ の点は $\mathrm{Q}(1,v)$（$0\le v\le1-z$）で，$z$ 軸との交点を O とすると
+  \[ \mathrm{OQ}^2=1+v^2 \]
+  これは $v\ge0$ で増加するので，最小値は $1$（$v=0$），最大値は $1+(1-z)^2$（$v=1-z$）である。
+
+  \textbf{② 合わせる}　$K$ の断面を $K_z$ とする。回転で $z$ 軸からの距離は変わらず，1回転で Q は円を1周するので
+  \begin{align*}
+    (x,y)\in K_z
+    &\iff \exists\,\mathrm{Q}\in T_z,\ x^2+y^2=\mathrm{OQ}^2\\
+    &\iff 1\le x^2+y^2\le1+(1-z)^2
+  \end{align*}
+  2行目は，Q が線分 $T_z$ の上を動くとき，$\mathrm{OQ}^2$ が最小値から最大値までの値をすべてとることによる。よって，断面積は
+  \[ S(z)=\pi\{1+(1-z)^2\}-\pi=\pi(1-z)^2 \]
+
+  \textbf{③ 積分する}　求める体積は
+  \[ \int_0^1\pi(1-z)^2\,dz=\pi\left[-\dfrac{(1-z)^3}{3}\right]_0^1=\dfrac{\pi}{3} \]
+
+  答：$\dfrac{\pi}{3}$。
+\end{answers}
+\end{document}

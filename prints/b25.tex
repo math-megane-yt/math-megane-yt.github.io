@@ -1,0 +1,33 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#25}{体積を面ごとに分けて，内接球の半径を求める}
+
+\begin{problems}
+\item 4点 $\mathrm{O}(0,0,0),\ \mathrm{A}(3,0,0),\ \mathrm{B}(0,4,0),\ \mathrm{C}(0,4,3)$ を頂点とする四面体 OABC の内接球の半径 $r$ を求めよ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item BC は $z$ 軸に平行なので，$xy$ 平面上の面 OAB に垂直である。四面体の体積 $V$ は
+  \[ V=\dfrac13\cdot\left(\dfrac12\cdot3\cdot4\right)\cdot3=6 \]
+
+  4つの面の面積を求める。
+  \begin{align*}
+    \triangle\mathrm{OAB}&=\dfrac12\cdot3\cdot4=6,&
+    \triangle\mathrm{OBC}&=\dfrac12\cdot4\cdot3=6,\\
+    \triangle\mathrm{OCA}&=\dfrac12\cdot3\cdot5=\dfrac{15}{2},&
+    \triangle\mathrm{ABC}&=\dfrac12\cdot5\cdot3=\dfrac{15}{2}
+  \end{align*}
+  ここで，$\overrightarrow{\mathrm{OA}}\cdot\overrightarrow{\mathrm{OC}}=0$ より $\mathrm{OA}\perp\mathrm{OC}$，$\mathrm{OC}=5$。また，$\overrightarrow{\mathrm{BA}}\cdot\overrightarrow{\mathrm{BC}}=(3,-4,0)\cdot(0,0,3)=0$ より $\mathrm{AB}\perp\mathrm{BC}$，$\mathrm{AB}=5$ である。
+  よって，表面積は $S=6+6+\dfrac{15}{2}+\dfrac{15}{2}=27$。
+
+  内接球の中心と4つの頂点を結ぶと，四面体は，高さがどれも $r$ の4つの四面体に分かれる。よって $V=\dfrac13rS$ であり
+  \[ 6=\dfrac13\cdot r\cdot27\iff r=\dfrac23 \]
+
+  検算：中心は $\left(\dfrac23,\,2,\,\dfrac23\right)$。平面 OCA：$3y-4z=0$ までの距離は $\dfrac{\left|6-\frac83\right|}{5}=\dfrac23$，平面 ABC：$4x+3y=12$ までの距離は $\dfrac{\left|\frac83+6-12\right|}{5}=\dfrac23$。
+
+  答：$r=\dfrac23$。
+\end{answers}
+\end{document}

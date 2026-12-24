@@ -1,0 +1,28 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#26}{距離の比が一定の点の集合を求める}
+
+\begin{problems}
+\item $\mathrm{A}(0,0),\ \mathrm{B}(4,0)$ のとき，$\mathrm{PA}:\mathrm{PB}=3:1$ となる点 P の集合 $M$ を求めよ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $\mathrm{P}(x,y)$ とおく。
+  \begin{align*}
+    \mathrm{P}\in M
+    &\iff \mathrm{PA}=3\mathrm{PB}\\
+    &\iff \mathrm{PA}^2=9\mathrm{PB}^2\quad(\because\ \mathrm{PA}\ge0,\ \mathrm{PB}\ge0)\\
+    &\iff x^2+y^2=9\{(x-4)^2+y^2\}\\
+    &\iff 8x^2+8y^2-72x+144=0\\
+    &\iff x^2+y^2-9x+18=0\\
+    &\iff \left(x-\dfrac92\right)^2+y^2=\dfrac94
+  \end{align*}
+
+  検算：線分 AB を $3:1$ に内分する点は $(3,0)$，外分する点は $(6,0)$。この2点の中点は $\left(\dfrac92,0\right)$，距離の半分は $\dfrac32$ で，円の中心と半径に一致する。
+
+  答：$M$ は，中心 $\left(\dfrac92,0\right)$，半径 $\dfrac32$ の円。
+\end{answers}
+\end{document}

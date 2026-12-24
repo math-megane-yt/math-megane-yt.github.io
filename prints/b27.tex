@@ -1,0 +1,26 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#27}{1文字ずつ固定して，最大・最小を求める}
+
+\begin{problems}
+\item $D=\{(x,y)\mid 0\le x\le1\ \text{かつ}\ 0\le y\le1\}$ とする。$D$ の上で，$f(x,y)=2x^2-2xy$ の最小値を求めよ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item \textbf{予選}　$0\le x\le1$ をみたす $x$ を任意にとって固定し，$y$ を $0\le y\le1$ の範囲で動かす。$x\ge0,\ y\le1$ より $-2xy\ge-2x$ なので
+  \[ f(x,y)=2x^2-2xy\ge2x^2-2x \]
+  等号は $y=1$ のとき成り立つ。よって，$x$ を固定したときの最小値は
+  \[ m(x)=2x^2-2x\quad(0\le x\le1) \]
+
+  \textbf{決勝}　$m(x)=2\left(x-\dfrac12\right)^2-\dfrac12$ で，$0\le\dfrac12\le1$ なので，$m(x)$ は $x=\dfrac12$ のとき最小値 $-\dfrac12$ をとる。
+
+  \textbf{まとめ}　$\forall(x,y)\in D,\ f(x,y)\ge m(x)\ge-\dfrac12$ であり，$\left(\dfrac12,1\right)\in D$，$f\left(\dfrac12,1\right)=\dfrac12-1=-\dfrac12$ である。
+
+  検算（$y$ を先に固定する）：$f(x,y)=2\left(x-\dfrac y2\right)^2-\dfrac{y^2}{2}$ で，$0\le\dfrac y2\le1$ なので，$y$ を固定したときの最小値は $-\dfrac{y^2}{2}$。これは $y=1$ のとき最小値 $-\dfrac12$ をとり，一致する。
+
+  答：$f$ の最小値は $-\dfrac12$（$x=\dfrac12,\ y=1$ のとき）。
+\end{answers}
+\end{document}
