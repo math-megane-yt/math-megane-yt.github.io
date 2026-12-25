@@ -1,0 +1,25 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#28}{「一般性を失わない」：値が変わらない動かし方で文字を減らす}
+
+\begin{problems}
+\item 実数 $x,\ y$ が $x>0$ かつ $y>0$ をみたしながら動くとき，$\dfrac{x^2+y^2}{(x+y)^2}$ のとる値の範囲を求めよ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $X=\{(x,y)\mid x>0\ \text{かつ}\ y>0\}$，$f(x,y)=\dfrac{x^2+y^2}{(x+y)^2}$ とおく。
+
+  \textbf{文字を減らす}　$(x,y)\in X$ を任意にとる。$k>0$ のとき，$kx>0$ かつ $ky>0$ であり，
+  \[ f(kx,ky)=\frac{k^2x^2+k^2y^2}{k^2(x+y)^2}=f(x,y) \]
+  となる。$k=\dfrac1{x+y}$ とすると，$kx+ky=1$ となる。つまり，どの $(x,y)\in X$ についても，$X$ の要素のうち和が $1$ のもので，$f$ の値が同じものがある。よって，$x+y=1$ としても一般性を失わない。
+
+  \textbf{値の範囲}　$x+y=1$ のとき，$y=1-x$ で，$x>0$ かつ $y>0$ は $0<x<1$ と同値である。このとき
+  \[ f(x,1-x)=x^2+(1-x)^2=2\left(x-\frac12\right)^2+\frac12 \]
+  $0<x<1$ での値域は，$\dfrac12$ 以上 $1$ 未満である。
+
+  答：$\dfrac12\le\dfrac{x^2+y^2}{(x+y)^2}<1$（最小値 $\dfrac12$ は $x=y$ のとき。最大値はない）。
+\end{answers}
+\end{document}

@@ -46,6 +46,12 @@
 | b23 | [ベクトルの終点はどこまで動く？](../planb/b23.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b23_review.pdf) |
 | b24 | [空間の座標：球面・平面・法線ベクトル](../planb/b24.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b24_review.pdf) |
 | b24b | [正射影の面積は \|cosθ\| 倍：法線ベクトルで面積を測る](../planb/b24b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b24b_review.pdf) |
+| b25 | [四面体の体積と内接球：V=(1/3)rS](../planb/b25.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b25_review.pdf) |
+| b26 | [角の二等分線とアポロニウスの円・球](../planb/b26.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b26_review.pdf) |
+| b27 | [2変数関数の最大・最小：文字を1つずつ固定する予選決勝法](../planb/b27.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b27_review.pdf) |
+| b27b | [空間の通過領域と体積：どの順番で断面を切るか](../planb/b27b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b27b_review.pdf) |
+| b27c | [3変数関数の値域：定義域を立体で描いて平面を動かす](../planb/b27c.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b27c_review.pdf) |
+| b28 | [「一般性を失わない」とは：相似、回転、対称で文字を減らす](../planb/b28.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b28_review.pdf) |
 
 ## β版
 

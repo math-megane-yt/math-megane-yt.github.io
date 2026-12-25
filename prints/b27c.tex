@@ -1,0 +1,45 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#27c}{3つの文字の動く範囲を立体で描いて，値の範囲を求める}
+
+\begin{problems}
+\item 実数 $x,\ y,\ z$ が，$x+y+z=0$ かつ $x^2+y^2+z^2=6$ をみたしながら動く。
+  \begin{enumerate}
+  \item[(1)] $z$ のとる値の範囲を求めよ。
+  \item[(2)] $xyz$ のとる値の範囲を求めよ。
+  \end{enumerate}
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 点 $(x,y,z)$ が動く範囲 $D$ は，原点を通る平面 $x+y+z=0$ と，球面 $x^2+y^2+z^2=6$ の共通部分で，円である。
+
+  \textbf{(1)}　実数 $k$ について，$z$ が値 $k$ をとることは，次のように言いかえられる。
+  \begin{align*}
+    &\exists(x,y)\in\mathbb{R}^2,\ x+y+k=0\ \text{かつ}\ x^2+y^2+k^2=6\\
+    \iff{}&\exists(x,y)\in\mathbb{R}^2,\ x+y=-k\ \text{かつ}\ xy=k^2-3\\
+    \iff{}&t^2+kt+k^2-3=0\ \text{が実数解をもつ}\\
+    \iff{}&k^2-4(k^2-3)\ge0\\
+    \iff{}&-2\le k\le2
+  \end{align*}
+  2行目は，$xy=\dfrac{(x+y)^2-(x^2+y^2)}2=\dfrac{k^2-(6-k^2)}2=k^2-3$ による。
+
+  答：$-2\le z\le2$。
+
+  \textbf{(2)}　$D$ の点では $xy=z^2-3$ なので
+  \[ xyz=z(z^2-3)=z^3-3z \]
+  (1) から，$z$ は $-2\le z\le2$ の値をすべてとる。よって，$g(z)=z^3-3z$（$-2\le z\le2$）の値域を求めればよい。$g'(z)=3(z+1)(z-1)$ より，増減は次のとおり。
+  \[
+    \begin{array}{c|ccccccc}
+      z & -2 & \cdots & -1 & \cdots & 1 & \cdots & 2\\ \hline
+      g'(z) & & + & 0 & - & 0 & + & \\ \hline
+      g(z) & -2 & \nearrow & 2 & \searrow & -2 & \nearrow & 2
+    \end{array}
+  \]
+  最大値は $2$，最小値は $-2$ で，$g$ は連続なので，その間の値もすべてとる。
+
+  答：$-2\le xyz\le2$。
+\end{answers}
+\end{document}

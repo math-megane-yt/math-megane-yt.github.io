@@ -41,7 +41,13 @@
 <a class="ep-card" href="../b22/"><img src="../../assets/thumbs/b22_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b22</span><br>微分で増減を調べる：3次関数と分数関数</div></a>
 <a class="ep-card" href="../b23/"><img src="../../assets/thumbs/b23_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b23</span><br>ベクトルの終点はどこまで動く？</div></a>
 <a class="ep-card" href="../b24/"><img src="../../assets/thumbs/b24_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b24</span><br>空間の座標：球面・平面・法線ベクトル</div></a>
-<a class="ep-card" href="../b24b/"><img src="../../assets/thumbs/b24b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b24b</span><br>正射影の面積は \lvertcosθ\rvert 倍：法線ベクトルで面積を測る</div></a>
+<a class="ep-card" href="../b24b/"><img src="../../assets/thumbs/b24b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b24b</span><br>正射影の面積は |cosθ| 倍：法線ベクトルで面積を測る</div></a>
+<a class="ep-card" href="../b25/"><img src="../../assets/thumbs/b25_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b25</span><br>四面体の体積と内接球：V=(1/3)rS</div></a>
+<a class="ep-card" href="../b26/"><img src="../../assets/thumbs/b26_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b26</span><br>角の二等分線とアポロニウスの円・球</div></a>
+<a class="ep-card" href="../b27/"><img src="../../assets/thumbs/b27_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b27</span><br>2変数関数の最大・最小：文字を1つずつ固定する予選決勝法</div></a>
+<a class="ep-card" href="../b27b/"><img src="../../assets/thumbs/b27b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b27b</span><br>空間の通過領域と体積：どの順番で断面を切るか</div></a>
+<a class="ep-card" href="../b27c/"><img src="../../assets/thumbs/b27c_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b27c</span><br>3変数関数の値域：定義域を立体で描いて平面を動かす</div></a>
+<a class="ep-card" href="../b28/"><img src="../../assets/thumbs/b28_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b28</span><br>「一般性を失わない」とは：相似、回転、対称で文字を減らす</div></a>
 </div>
 
 全体の計画は [講義リスト](roadmap.md) を見てください。
