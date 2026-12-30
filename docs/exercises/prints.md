@@ -52,6 +52,18 @@
 | b27b | [空間の通過領域と体積：どの順番で断面を切るか](../planb/b27b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b27b_review.pdf) |
 | b27c | [3変数関数の値域：定義域を立体で描いて平面を動かす](../planb/b27c.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b27c_review.pdf) |
 | b28 | [「一般性を失わない」とは：相似、回転、対称で文字を減らす](../planb/b28.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b28_review.pdf) |
+| b29 | [最大値・最小値は本当に「ある」のか](../planb/b29.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b29_review.pdf) |
+| b30 | [必要条件で絞って、十分性で閉じる](../planb/b30.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b30_review.pdf) |
+| b31 | [中間値の定理で「存在する」を示す：比べる2点の選び方](../planb/b31.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b31_review.pdf) |
+| b31b | [対数とは何か：指数関数の逆関数として定義する｜真数条件も公式も定義から](../planb/b31b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b31b_review.pdf) |
+| b32 | [数学的帰納法：2つ前まで仮定する型](../planb/b32.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b32_review.pdf) |
+| b32b | [漸化式の極限：候補探しと収束の証明](../planb/b32b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b32b_review.pdf) |
+| b33 | [複素数平面の基礎：数を点と見る](../planb/b33.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b33_review.pdf) |
+| b33b | [複素数の n 乗根と「実数になる条件」](../planb/b33b.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b33b_review.pdf) |
+| b34 | [複素数平面の変換：平行移動、回転、1/z で円はどこへ移るか](../planb/b34.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b34_review.pdf) |
+| b35 | [整数：ax+by が作る数とガウス記号](../planb/b35.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b35_review.pdf) |
+| b36 | [置き換えと合成で一撃：最大値と最小値の答案を1行ずつ読む](../planb/b36.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b36_review.pdf) |
+| b37 | [不等式で押さえて等号で決める](../planb/b37.md) | [:material-file-pdf-box: PDF](../exercises/pdf/b37_review.pdf) |
 
 ## β版
 

@@ -48,6 +48,18 @@
 <a class="ep-card" href="../b27b/"><img src="../../assets/thumbs/b27b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b27b</span><br>空間の通過領域と体積：どの順番で断面を切るか</div></a>
 <a class="ep-card" href="../b27c/"><img src="../../assets/thumbs/b27c_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b27c</span><br>3変数関数の値域：定義域を立体で描いて平面を動かす</div></a>
 <a class="ep-card" href="../b28/"><img src="../../assets/thumbs/b28_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b28</span><br>「一般性を失わない」とは：相似、回転、対称で文字を減らす</div></a>
+<a class="ep-card" href="../b29/"><img src="../../assets/thumbs/b29_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b29</span><br>最大値・最小値は本当に「ある」のか</div></a>
+<a class="ep-card" href="../b30/"><img src="../../assets/thumbs/b30_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b30</span><br>必要条件で絞って、十分性で閉じる</div></a>
+<a class="ep-card" href="../b31/"><img src="../../assets/thumbs/b31_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b31</span><br>中間値の定理で「存在する」を示す：比べる2点の選び方</div></a>
+<a class="ep-card" href="../b31b/"><img src="../../assets/thumbs/b31b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b31b</span><br>対数とは何か：指数関数の逆関数として定義する｜真数条件も公式も定義から</div></a>
+<a class="ep-card" href="../b32/"><img src="../../assets/thumbs/b32_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b32</span><br>数学的帰納法：2つ前まで仮定する型</div></a>
+<a class="ep-card" href="../b32b/"><img src="../../assets/thumbs/b32b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b32b</span><br>漸化式の極限：候補探しと収束の証明</div></a>
+<a class="ep-card" href="../b33/"><img src="../../assets/thumbs/b33_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b33</span><br>複素数平面の基礎：数を点と見る</div></a>
+<a class="ep-card" href="../b33b/"><img src="../../assets/thumbs/b33b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b33b</span><br>複素数の n 乗根と「実数になる条件」</div></a>
+<a class="ep-card" href="../b34/"><img src="../../assets/thumbs/b34_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b34</span><br>複素数平面の変換：平行移動、回転、1/z で円はどこへ移るか</div></a>
+<a class="ep-card" href="../b35/"><img src="../../assets/thumbs/b35_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b35</span><br>整数：ax+by が作る数とガウス記号</div></a>
+<a class="ep-card" href="../b36/"><img src="../../assets/thumbs/b36_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b36</span><br>置き換えと合成で一撃：最大値と最小値の答案を1行ずつ読む</div></a>
+<a class="ep-card" href="../b37/"><img src="../../assets/thumbs/b37_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b37</span><br>不等式で押さえて等号で決める</div></a>
 </div>
 
 全体の計画は [講義リスト](roadmap.md) を見てください。
