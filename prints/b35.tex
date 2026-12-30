@@ -1,0 +1,24 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#35}{整数：$ax+by$ が作る数とガウス記号}
+
+\begin{problems}
+\item 直線 $5x-12y+m=0$ を考える。$m$ がどんな実数でも，この直線から距離 $r$ 以下の所に格子点があるような，正の数 $r$ の範囲を求めよ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $\sqrt{5^2+12^2}=13$ なので，条件は次の (A) である。
+  \[ \forall m\in\mathbb{R},\ \exists(X,Y)\in\mathbb{Z}^2,\ |5X-12Y+m|\le13r\quad\cdots\cdots\text{(A)} \]
+  $k\in\mathbb{Z}$ を任意にとり，$(X,Y)=(5k,2k)$ とおくと，$5X-12Y=25k-24k=k$。よって，$(X,Y)\mapsto5X-12Y$ は $\mathbb{Z}$ への全射である。
+
+  したがって，$|5X-12Y+m|$ の最小値は，例題と同じ
+  \[ h(m)=\min_{n\in\mathbb{Z}}|n+m|=\min\{m-[m],\ [m]+1-m\} \]
+  である（$[m]$ はガウス記号）。$h$ の最大値は $\dfrac12$ なので
+  \[ \text{(A)}\iff\forall m\in\mathbb{R},\ h(m)\le13r\iff\frac12\le13r \]
+
+  答：$r\ge\dfrac1{26}$。
+\end{answers}
+\end{document}

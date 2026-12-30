@@ -1,0 +1,30 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#32b}{漸化式の極限：候補探しと収束の証明}
+
+\begin{problems}
+\item $a_1=1$，$a_{n+1}=\sqrt{2a_n+3}$（$n\in\mathbb{N}$）のとき，$\displaystyle\lim_{n\to\infty}a_n$ を求めよ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item \textbf{候補（下書き）}
+  \[ \alpha=\sqrt{2\alpha+3}\iff\alpha^2=2\alpha+3\ \text{かつ}\ \alpha\ge0\iff\alpha=3 \]
+
+  \textbf{収束の証明}
+
+  $a_1=1>0$ であり，$a_n>0\Rightarrow\sqrt{2a_n+3}>0$ なので，帰納法で $\forall n\in\mathbb{N},\ a_n>0$。
+
+  有理化すると
+  \[ a_{n+1}-3=\sqrt{2a_n+3}-3=\frac{2(a_n-3)}{\sqrt{2a_n+3}+3} \]
+  $\sqrt{2a_n+3}\ge0$ より分母は $3$ 以上なので
+  \[ \forall n\in\mathbb{N},\ |a_{n+1}-3|\le\frac23|a_n-3| \]
+  $|a_1-3|=2$ なので
+  \[ 0\le|a_n-3|\le\left(\frac23\right)^{n-1}|a_1-3|=2\left(\frac23\right)^{n-1} \]
+  $2\left(\dfrac23\right)^{n-1}\to0$ なので，はさみうちの原理より $|a_n-3|\to0$。
+
+  答：$\displaystyle\lim_{n\to\infty}a_n=3$。
+\end{answers}
+\end{document}

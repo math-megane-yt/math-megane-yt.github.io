@@ -1,0 +1,26 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#33}{複素数平面の基礎：数を点と見る}
+
+\begin{problems}
+\item $a$ を実数とする。2つの2次方程式
+  \[ \text{①}\ x^2-2ax+a+2=0,\qquad\text{②}\ x^2+2x+a=0 \]
+  の少なくとも一方が虚数解をもつような $a$ の範囲を求めよ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $T=\{a\in\mathbb{R}\mid\text{①または②が虚数解をもつ}\}$ とする。「少なくとも一方」は，否定から考える。否定は「①も②も虚数解をもたない」である。係数がすべて実数なので，虚数解をもたないことは $D\ge0$ と同値である。
+  \begin{align*}
+    \text{①：}&\quad\frac D4=a^2-a-2\ge0\iff a\le-1\ \text{または}\ a\ge2\\
+    \text{②：}&\quad\frac D4=1-a\ge0\iff a\le1
+  \end{align*}
+  両方をみたすのは $a\le-1$ なので
+  \[ T^c=\{a\in\mathbb{R}\mid a\le-1\} \]
+  求める範囲は，その補集合である。
+
+  答：$T=\{a\in\mathbb{R}\mid a>-1\}$。
+\end{answers}
+\end{document}

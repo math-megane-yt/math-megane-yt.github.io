@@ -1,0 +1,23 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#30}{必要条件で絞って，十分性で閉じる}
+
+\begin{problems}
+\item 直線 $(m+1)x+(2m-1)y-5m+1=0$ は，実数 $m$ がどんな値でも，ある決まった点を通る。その点 $(x,y)$ を求めよ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 求める条件は，次の $(\star)$ である。
+  \[ (\star)\quad\forall m\in\mathbb{R},\ (m+1)x+(2m-1)y-5m+1=0 \]
+  \textbf{必要性}　$(\star)$ が成り立つとする。$m=-1$ を代入すると，$-3y+6=0$ より $y=2$。$m=\dfrac12$ を代入すると，$\dfrac32x-\dfrac32=0$ より $x=1$。よって，候補は $(1,2)$ だけである。
+
+  \textbf{十分性}　逆に，$(x,y)=(1,2)$ とし，$m\in\mathbb{R}$ を任意にとる。
+  \[ (\text{左辺})=(m+1)+2(2m-1)-5m+1=0 \]
+  $m$ は任意なので，$(\star)$ が成り立つ。
+
+  答：$(x,y)=(1,2)$。
+\end{answers}
+\end{document}

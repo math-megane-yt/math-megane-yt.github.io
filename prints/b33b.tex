@@ -1,0 +1,28 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#33b}{複素数の $n$ 乗根と「実数になる条件」}
+
+\begin{problems}
+\item $z+\dfrac1z$ が実数になるような，$0$ でない複素数 $z$ の全体
+  \[ T=\left\{z\in\mathbb{C}\ \middle|\ z\ne0,\ z+\frac1z\in\mathbb{R}\right\} \]
+  を求めよ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $z\ne0$ とする。$z\cdot\dfrac1z=1$ の共役から $\overline{z}\,\overline{\left(\dfrac1z\right)}=1$ なので
+  \[ \overline{z+\frac1z}=\overline{z}+\frac1{\overline{z}} \]
+  $\alpha\in\mathbb{R}\iff\alpha=\overline{\alpha}$ より
+  \begin{align*}
+    z+\frac1z\in\mathbb{R}
+    &\iff z+\frac1z=\overline{z}+\frac1{\overline{z}}\\
+    &\iff(z-\overline{z})\left(1-\frac1{|z|^2}\right)=0
+      &&\left(\because \frac1z-\frac1{\overline{z}}=-\frac{z-\overline{z}}{|z|^2}\right)\\
+    &\iff z=\overline{z}\ \text{または}\ |z|=1
+  \end{align*}
+
+  答：$T=\mathbb{R}_{\ne0}\cup\{z\in\mathbb{C}\mid|z|=1\}$（$0$ でない実数の全体と，単位円の和集合）。
+\end{answers}
+\end{document}

@@ -1,0 +1,28 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#37}{不等式で押さえて等号で決める}
+
+\begin{problems}
+\item $a,\ b,\ c$ がそれぞれ単位円 $S^1$ の上を動くとき，
+  \[ f(a,b,c)=a\cdot b+b\cdot c+c\cdot a \]
+  の最小値を求めよ。最小のときの点を書かないなら，その理由も述べよ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item \textbf{予選}　$b,c$ を固定すると，$f(a,b,c)=a\cdot(b+c)+b\cdot c$ である。
+  \[ a\cdot(b+c)\ge-|b+c| \]
+  で，等号は，$a$ が $b+c$ と反対向きのとき，または $b+c=\vec0$ のときに成り立つ。このような $a$ は，どの $b,c$ にもある。よって，予選の最小値は
+  \[ g(b,c)=b\cdot c-|b+c| \]
+
+  \textbf{決勝}　$b,c$ のなす角を $\theta\in[0,\pi]$ とし，$t=\cos\dfrac{\theta}2$ とおくと，$t$ の変域は $[0,1]$ で
+  \[ g(b,c)=2t^2-1-2t=2\left(t-\frac12\right)^2-\frac32 \]
+  よって，$t=\dfrac12$ のとき最小となる。
+
+  \textbf{点があること}　$\mathrm{Im}\,g=\{2t^2-1-2t\mid t\in[0,1]\}\ni-\dfrac32$ であり，予選の等号をみたす $a$ もある。したがって，$f$ の値が $-\dfrac32$ となる $a,b,c$ がある。
+
+  答：$f$ の最小値は $-\dfrac32$。
+\end{answers}
+\end{document}

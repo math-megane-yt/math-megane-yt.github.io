@@ -1,0 +1,25 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#32}{数学的帰納法：2つ前まで仮定する型}
+
+\begin{problems}
+\item $a_n=(1+\sqrt2)^n+(1-\sqrt2)^n$ が，すべての自然数 $n$ で整数になること（$\forall n\in\mathbb{N},\ a_n\in\mathbb{Z}$）を示せ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $\alpha=1+\sqrt2$，$\beta=1-\sqrt2$ とおく。和は $\alpha+\beta=2$，積は $\alpha\beta=1-2=-1$ である。
+  \[ \alpha^{n+1}+\beta^{n+1}=(\alpha+\beta)(\alpha^n+\beta^n)-\alpha\beta(\alpha^{n-1}+\beta^{n-1}) \]
+  より
+  \[ a_{n+1}=2a_n+a_{n-1}\qquad(n\ge2) \]
+
+  \textbf{出発点}　$a_1=2\in\mathbb{Z}$，$a_2=2^2-2\times(-1)=6\in\mathbb{Z}$ である。
+
+  \textbf{帰納の段階}　$n\in\mathbb{N}_{\ge2}$ を任意にとり，$a_{n-1},a_n\in\mathbb{Z}$ を仮定する。漸化式と仮定から
+  \[ a_{n+1}=2a_n+a_{n-1}\in\mathbb{Z} \]
+
+  以上より，$\forall n\in\mathbb{N},\ a_n\in\mathbb{Z}$。
+\end{answers}
+\end{document}

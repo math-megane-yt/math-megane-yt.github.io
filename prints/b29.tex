@@ -1,0 +1,27 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#29}{最大値・最小値は本当に「ある」のか}
+
+\begin{problems}
+\item 点 $\mathrm P$ が，放物線 $y=1-x^2$（$-1\le x\le1$）の上を動く。$\mathrm Q(0,-1)$，$\mathrm R(-1,0)$ とするとき，三角形 $\mathrm{PQR}$ の面積の最大値を求めよ。$\mathrm P$ が $\mathrm R$ に重なるときは，面積 $0$ とする。最大値があることも述べよ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $\mathrm P$ の $x$ 座標を $x$（$-1\le x\le1$），三角形 $\mathrm{PQR}$ の面積を $S(x)$ とする。直線 $\mathrm{QR}$ は $x+y+1=0$ で，$\mathrm{QR}=\sqrt2$ である。点と直線の距離の公式から
+  \[ S(x)=\frac12\cdot\sqrt2\cdot\frac{|x+(1-x^2)+1|}{\sqrt2}=\frac{2+x-x^2}2 \]
+  （∵ $2+x-x^2=(2-x)(1+x)\ge0$）
+
+  \textbf{最大値があること}　$[-1,1]$ は有界閉集合で，$S$ は連続なので，最大値がある。
+
+  \textbf{最大値}
+  \[ S(x)=\frac98-\frac12\left(x-\frac12\right)^2 \]
+  より，$x=\dfrac12$ で最大となる。
+
+  答：$S$ の最大値は $\dfrac98$（$\mathrm P\left(\dfrac12,\dfrac34\right)$ のとき）。
+
+  このとき，$y'=-2x$ より $\mathrm P$ での接線の傾きは $-1$ で，直線 $\mathrm{QR}$ と平行である。
+\end{answers}
+\end{document}

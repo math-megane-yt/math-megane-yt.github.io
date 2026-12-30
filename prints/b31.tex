@@ -1,0 +1,22 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#31}{中間値の定理で「存在する」を示す：比べる2点の選び方}
+
+\begin{problems}
+\item $f:[0,1]\to[0,1]$ が連続であるとする。このとき，$f(c)=c$ となる $c\in[0,1]$ があることを示せ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $g(x)=f(x)-x$ とおくと，$g$ は $[0,1]$ で連続である。
+  \begin{align*}
+    g(0)&=f(0)\ge0&&(\because f(0)\in[0,1])\\
+    g(1)&=f(1)-1\le0&&(\because f(1)\in[0,1])
+  \end{align*}
+  $g(1)\le0\le g(0)$ なので，中間値の定理より $\exists c\in[0,1],\ g(c)=0$，つまり $f(c)=c$ である。
+
+  （$g(0)$，$g(1)$ はどちらも $0$ になるかもしれないので，等号をつけて，両端を含む区間で答える。）
+\end{answers}
+\end{document}

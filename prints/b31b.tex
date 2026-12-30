@@ -1,0 +1,23 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#31b}{対数とは何か：指数関数の逆関数として定義する}
+
+\begin{problems}
+\item 不等式 $\log_3x+\log_3(x-2)<1$ を解け。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 真数条件は，$x>0$ かつ $x-2>0$，つまり $x>2$ である。$1=\log_33$ なので
+  \begin{align*}
+    &\log_3x+\log_3(x-2)<1\\
+    \iff{}&x>2\ \text{かつ}\ \log_3\{x(x-2)\}<\log_33\\
+    \iff{}&x>2\ \text{かつ}\ x(x-2)<3&&(\because \text{底}\ 3>1,\ x>2\ \text{のとき}\ x(x-2)>0)\\
+    \iff{}&x>2\ \text{かつ}\ -1<x<3&&(\because (x-3)(x+1)<0)
+  \end{align*}
+
+  答：$2<x<3$。
+\end{answers}
+\end{document}

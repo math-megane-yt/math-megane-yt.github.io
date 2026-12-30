@@ -1,0 +1,22 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#36}{置き換えと合成で一撃：最大値と最小値の答案を1行ずつ読む}
+
+\begin{problems}
+\item 直角三角形の3辺を $a,\ b,\ c$ とし，$c$ を斜辺とする。$\dfrac{(a+b+c)^2}{ab}$ の最小値を求めよ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item 分母も分子も2次の斉次式なので，3辺を $r$ 倍しても値は変わらない。よって，$c=1$ としてよい。
+  \[ D=S^1\cap\{(a,b)\mid a>0,\ b>0\},\qquad f:D\to\mathbb{R},\ f(a,b)=\frac{(a+b+1)^2}{ab} \]
+  とおく。$t=g(a,b)=a+b$ とおくと，$\mathrm{Im}\,g=(1,\sqrt2]$，$ab=\dfrac{t^2-1}2$ なので
+  \[ f(a,b)=\frac{2(t+1)^2}{(t+1)(t-1)}=\frac{2(t+1)}{t-1}=2+\frac4{t-1}=:h(t) \]
+  $h$ は $(1,\sqrt2]$ で減少するので
+  \[ \min f=h(\sqrt2)=2+4(\sqrt2+1)=6+4\sqrt2 \]
+
+  答：最小値は $6+4\sqrt2$（$a=b$ のとき）。
+\end{answers}
+\end{document}
