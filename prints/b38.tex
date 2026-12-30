@@ -1,0 +1,32 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#38}{固定と存在条件：文字を1つずつ消す}
+
+\begin{problems}
+\item $-1\le r\le q\le1$ のとき，
+  \[ f(q,r)=(q-r)(1+qr) \]
+  のとりうる値の範囲を求めよ。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $X=q-r$，$Y=qr$，$z=f(q,r)$ とおくと，$z=X(1+Y)$ である。
+
+  \textbf{$q,r$ がある条件}　$q$ と $-r$ は，$t^2-Xt-Y=0$ の2つの解である。$r\le q$ から $X\ge0$ であり，2つの解（重解も入れる）がどちらも $[-1,1]$ にある条件を考えて
+  \begin{align*}
+    &\exists(q,r)\in[-1,1]^2,\ (r\le q\ \text{かつ}\ q-r=X\ \text{かつ}\ qr=Y)\\
+    &\iff 0\le X\le2\ \text{かつ}\ -\frac{X^2}4\le Y\le1-X
+  \end{align*}
+
+  \textbf{$Y$ を消す}　$X$ を固定して $Y$ を動かすと
+  \[ X-\frac{X^3}4\le z\le 2X-X^2 \]
+
+  \textbf{$X$ を消す}　上は $2X-X^2=1-(X-1)^2\le1$（等号は $X=1$）。
+  下は $0\le X\le2$ から $X\left(1-\dfrac{X^2}4\right)\ge0$（等号は $X=0$）。
+  逆に，$2X-X^2$ は $[0,1]$ で連続で，$0$ から $1$ までのすべての値をとる（このとき $Y=1-X$）。
+
+  答：$0\le f(q,r)\le1$。
+\end{answers}
+\end{document}

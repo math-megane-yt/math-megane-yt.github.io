@@ -1,0 +1,26 @@
+\documentclass[lualatex,paper=a4]{jlreq}
+\usepackage{review}
+\begin{document}
+\printtitle{入門\#37b}{立体の影の面積と内積の和}
+
+\begin{problems}
+\item 1辺 $1$ の立方体の，単位法線ベクトル $\vec n$ をもつ平面への正射影の面積を $S(\vec n)$ とする。
+  $S$ の最大値を求めよ（立方体の辺は $x$ 軸，$y$ 軸，$z$ 軸に平行とする）。
+  \workspace[16em]
+\end{problems}
+
+\answerpage
+\begin{answers}
+\item $\vec n=(a,b,c)$，$a^2+b^2+c^2=1$ とおく。6つの面の外向き単位法線ベクトルと $\vec n$ の内積は
+  \[ a,\ -a,\ b,\ -b,\ c,\ -c \]
+  であり，どの面の面積も $1$ である。立方体は凸だから
+  \[ S(\vec n)=\frac12\bigl(2|a|+2|b|+2|c|\bigr)=|a|+|b|+|c| \]
+
+  \textbf{押さえる}　$|a|+|b|+|c|=(1,1,1)\cdot(|a|,|b|,|c|)$ だから，コーシー・シュワルツの不等式より
+  \[ S(\vec n)\le\sqrt3\,\sqrt{a^2+b^2+c^2}=\sqrt3 \]
+
+  \textbf{等号}　$|a|=|b|=|c|$ のとき成り立つ。例えば $\vec n=\dfrac1{\sqrt3}(1,1,1)$ で $S(\vec n)=\sqrt3$。
+
+  答：$S$ の最大値は $\sqrt3$。
+\end{answers}
+\end{document}
