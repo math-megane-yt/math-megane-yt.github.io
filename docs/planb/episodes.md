@@ -60,6 +60,8 @@
 <a class="ep-card" href="../b35/"><img src="../../assets/thumbs/b35_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b35</span><br>整数：ax+by が作る数とガウス記号</div></a>
 <a class="ep-card" href="../b36/"><img src="../../assets/thumbs/b36_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b36</span><br>置き換えと合成で一撃：最大値と最小値の答案を1行ずつ読む</div></a>
 <a class="ep-card" href="../b37/"><img src="../../assets/thumbs/b37_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b37</span><br>不等式で押さえて等号で決める</div></a>
+<a class="ep-card" href="../b37b/"><img src="../../assets/thumbs/b37b_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b37b</span><br>立体の影の面積と内積の和</div></a>
+<a class="ep-card" href="../b38/"><img src="../../assets/thumbs/b38_thumb.png" alt="" loading="lazy"><div class="ep-body"><span class="ep-id">b38</span><br>固定と存在条件：文字を1つずつ消す答案を読む</div></a>
 </div>
 
 全体の計画は [講義リスト](roadmap.md) を見てください。
